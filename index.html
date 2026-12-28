@@ -1,0 +1,2951 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>موقع بكالوريا الجزائر - موقعك نحو النجاح</title>
+<meta name="theme-color" content="#1a5f7a">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { font-family:'Segoe UI',Tahoma,Arial,sans-serif; background:linear-gradient(135deg,#f0f4f8 0%,#e8eef5 100%); color:#2c3e50; line-height:1.7; min-height:100vh; transition:background 0.3s,color 0.3s; overflow-x:hidden; }
+button,select,input,textarea { font-family:inherit; }
+.container { max-width:1200px; margin:0 auto; padding:0 20px; }
+header { background:linear-gradient(135deg,#1a5f7a 0%,#2c7a9e 50%,#1a5f7a 100%); color:#fff; padding:40px 0; text-align:center; position:relative; overflow:hidden; box-shadow:0 4px 20px rgba(26,95,122,0.3); }
+header::before { content:''; position:absolute; top:-50%; left:-50%; width:200%; height:200%; background:radial-gradient(circle,rgba(255,255,255,0.1) 0%,transparent 70%); animation:rotate 20s linear infinite; }
+@keyframes rotate { to { transform:rotate(360deg); } }
+header h1 { font-size:2.6rem; margin-bottom:8px; position:relative; z-index:1; text-shadow:2px 2px 4px rgba(0,0,0,0.2); }
+header p { font-size:1.1rem; opacity:0.95; position:relative; z-index:1; }
+nav { background:#fff; box-shadow:0 2px 10px rgba(0,0,0,0.08); position:sticky; top:0; z-index:100; }
+nav ul { display:flex; justify-content:center; list-style:none; flex-wrap:wrap; }
+nav ul li a { display:block; padding:15px 20px; text-decoration:none; color:#1a5f7a; font-weight:600; transition:all 0.3s; border-bottom:3px solid transparent; cursor:pointer; font-size:0.95rem; }
+nav ul li a:hover, nav ul li a.active { background:#f0f4f8; border-bottom-color:#2c7a9e; color:#2c7a9e; }
+.page { display:none; animation:fadeIn 0.5s; }
+.page.active { display:block; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+.welcome { background:#fff; border-radius:20px; padding:50px 40px; margin:40px auto; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.08); position:relative; overflow:hidden; }
+.welcome::before { content:'🎓'; position:absolute; font-size:150px; opacity:0.05; top:10px; left:20px; }
+.welcome h2 { font-size:2.2rem; color:#1a5f7a; margin-bottom:20px; }
+.welcome p { font-size:1.1rem; color:#555; max-width:700px; margin:0 auto 15px; }
+.welcome .highlight { color:#e74c3c; font-weight:700; }
+.countdown-section { background:#fff; border-radius:20px; padding:45px 30px; margin:40px auto; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.08); position:relative; overflow:hidden; }
+.countdown-section::before { content:''; position:absolute; top:0; left:0; right:0; height:5px; background:linear-gradient(90deg,#1a5f7a,#2c7a9e,#e74c3c,#2c7a9e,#1a5f7a); }
+.countdown-section h2 { font-size:2rem; color:#1a5f7a; margin-bottom:10px; }
+.countdown-section .subtitle { color:#666; font-size:1.05rem; margin-bottom:35px; }
+.countdown-grid { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; margin-bottom:35px; }
+.countdown-circle { width:140px; height:140px; border-radius:50%; display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; position:relative; box-shadow:0 8px 25px rgba(44,122,158,0.35); transition:transform 0.3s; }
+.countdown-circle:hover { transform:scale(1.05); }
+.countdown-circle::before { content:''; position:absolute; inset:6px; border-radius:50%; border:2px dashed rgba(255,255,255,0.35); }
+.countdown-circle .value { font-size:2.6rem; font-weight:800; line-height:1; }
+.countdown-circle .label { font-size:0.85rem; margin-top:6px; font-weight:600; }
+.countdown-circle.days { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); }
+.countdown-circle.hours { background:linear-gradient(135deg,#2c7a9e,#4a9fc4); }
+.countdown-circle.minutes { background:linear-gradient(135deg,#4a9fc4,#6bb6d6); }
+.countdown-circle.seconds { background:linear-gradient(135deg,#e74c3c,#f39c12); }
+.countdown-message { font-size:1.1rem; color:#1a5f7a; font-weight:600; margin-bottom:30px; padding:15px 25px; background:#f0f4f8; border-radius:12px; display:inline-block; border-right:4px solid #2c7a9e; }
+.countdown-actions { display:flex; justify-content:center; gap:15px; flex-wrap:wrap; margin-bottom:25px; }
+.btn { display:inline-block; padding:12px 28px; border-radius:30px; text-decoration:none; font-weight:600; transition:all 0.3s; border:none; cursor:pointer; font-size:0.95rem; min-height:44px; display:inline-flex; align-items:center; justify-content:center; }
+.btn-primary { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; box-shadow:0 4px 15px rgba(44,122,158,0.35); }
+.btn-primary:hover { transform:translateY(-3px); }
+.btn-outline { background:transparent; color:#1a5f7a; border:2px solid #2c7a9e; }
+.btn-outline:hover { background:#1a5f7a; color:#fff; }
+.countdown-date { font-size:0.95rem; color:#666; padding-top:20px; border-top:1px dashed #e0e7ef; margin-top:10px; }
+.countdown-date strong { color:#e74c3c; }
+.progress-wrap { max-width:620px; margin:25px auto 0; padding:18px 22px; background:#f0f4f8; border-radius:14px; border-right:4px solid #2c7a9e; }
+.progress-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; font-size:0.95rem; font-weight:600; color:#1a5f7a; gap:10px; }
+.progress-percent { font-size:1.5rem; color:#e74c3c; font-weight:800; direction:ltr; }
+.progress-bar { width:100%; height:16px; background:#d0dae6; border-radius:10px; overflow:hidden; }
+.progress-fill { height:100%; width:0%; background:linear-gradient(90deg,#e74c3c,#f39c12,#2c7a9e); border-radius:10px; transition:width 0.8s; }
+.progress-dates { display:flex; justify-content:space-between; margin-top:10px; font-size:0.82rem; color:#666; gap:10px; }
+.sections-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:25px; margin:40px 0; }
+.section-card { background:#fff; border-radius:16px; padding:30px 25px; text-align:center; box-shadow:0 5px 20px rgba(0,0,0,0.06); transition:all 0.4s; border-top:4px solid #2c7a9e; cursor:pointer; position:relative; overflow:hidden; }
+.section-card::after { content:''; position:absolute; bottom:0; left:0; width:100%; height:0; background:linear-gradient(135deg,#1a5f7a,#2c7a9e); transition:height 0.4s; z-index:0; }
+.section-card:hover { transform:translateY(-10px); }
+.section-card:hover::after { height:100%; }
+.section-card:hover .icon, .section-card:hover h3, .section-card:hover p { color:#fff; position:relative; z-index:1; }
+.section-card .icon { font-size:3.5rem; margin-bottom:15px; display:block; }
+.section-card h3 { font-size:1.4rem; color:#1a5f7a; margin-bottom:10px; }
+.section-card p { color:#666; font-size:0.95rem; }
+.content-section { background:#fff; border-radius:20px; padding:40px; margin:40px 0; box-shadow:0 10px 30px rgba(0,0,0,0.08); }
+.content-section h2 { font-size:1.8rem; color:#1a5f7a; margin-bottom:25px; padding-bottom:15px; border-bottom:3px solid #e8eef5; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.calculator-box { background:#f8fafc; border-radius:16px; padding:25px; border:1px solid #e0e7ef; }
+.form-group { margin-bottom:20px; }
+.form-group label { display:block; margin-bottom:8px; font-weight:600; color:#1a5f7a; font-size:0.95rem; }
+.form-group select, .form-group input { width:100%; padding:12px 15px; border:2px solid #d0dae6; border-radius:10px; font-size:1rem; background:#fff; color:#2c3e50; outline:none; min-height:44px; }
+.form-group select:focus, .form-group input:focus { border-color:#2c7a9e; box-shadow:0 0 0 3px rgba(44,122,158,0.15); }
+.grades-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:12px; }
+.grade-input { display:flex; align-items:center; padding:12px 14px; background:#fff; border:2px solid #e0e7ef; border-radius:10px; font-size:0.95rem; min-height:44px; cursor:pointer; }
+.grade-input:hover { border-color:#2c7a9e; }
+.grade-input .coef { color:#666; font-size:0.8rem; margin-right:auto; background:#f0f4f8; padding:2px 8px; border-radius:20px; }
+.info-box { background:#eaf4fb; border-right:4px solid #2c7a9e; border-radius:10px; padding:15px 20px; margin-bottom:15px; }
+.info-box h4 { color:#1a5f7a; margin-bottom:8px; }
+.info-box p { color:#555; font-size:0.95rem; margin:0; }
+.exam-table { width:100%; border-collapse:collapse; margin:20px 0; background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,0.05); }
+.exam-table thead { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; }
+.exam-table th, .exam-table td { padding:12px 14px; text-align:right; border-bottom:1px solid #ddd; }
+.exam-table tbody tr:nth-child(even) { background:#f8fafc; }
+.exam-table tbody tr:last-child td { border-bottom:none; }
+.resource-card { background:#fff; border-radius:16px; padding:28px 22px 24px; text-align:center; display:flex; flex-direction:column; align-items:center; position:relative; overflow:hidden; box-shadow:0 5px 20px rgba(0,0,0,0.06); transition:transform 0.3s; }
+.resource-card::before { content:''; position:absolute; top:0; left:0; width:100%; height:4px; background:linear-gradient(90deg,#4facfe,#00f2fe); }
+.resource-card:hover { transform:translateY(-5px); box-shadow:0 8px 25px rgba(0,0,0,0.15); }
+.resource-card .icon { font-size:3rem; margin-bottom:14px; display:block; }
+.resource-card h3 { font-size:1.15rem; color:#1a5f7a; margin-bottom:10px; }
+.resource-card p { color:#666; font-size:0.92rem; margin-bottom:18px; flex-grow:1; }
+.resource-card .btn { margin-top:auto; padding:10px 24px; font-size:0.88rem; }
+.resource-chips { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; justify-content:center; }
+.resource-chips a { background:#eaf4fb; color:#1a5f7a; padding:5px 12px; border-radius:20px; font-size:0.78rem; font-weight:600; text-decoration:none; border:1px solid #cfe3ef; transition:all 0.2s; }
+.resource-chips a:hover { background:#2c7a9e; color:#fff; border-color:#2c7a9e; }
+.resource-years { display:grid; grid-template-columns:repeat(4,1fr); gap:5px; margin-bottom:14px; width:100%; }
+.resource-years a { background:#eaf4fb; color:#1a5f7a; padding:7px 4px; border-radius:6px; font-size:0.8rem; font-weight:700; text-decoration:none; text-align:center; border:1px solid #cfe3ef; font-family:'Courier New',monospace; transition:all 0.2s; }
+.resource-years a:hover { background:#2c7a9e; color:#fff; transform:translateY(-2px); }
+.resource-years a.recent { background:linear-gradient(135deg,#4facfe,#00f2fe); color:#fff; border-color:#4facfe; }
+.tips-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:22px; margin-top:25px; }
+.tip-card { background:linear-gradient(135deg,#f8fafc,#eaf4fb); border-radius:16px; padding:26px 22px; border:2px solid transparent; transition:all 0.3s; }
+.tip-card:hover { border-color:#4facfe; transform:translateY(-4px); }
+.tip-card .emoji { font-size:2.2rem; margin-bottom:12px; display:inline-block; }
+.tip-card h4 { color:#1a5f7a; margin-bottom:10px; font-size:1.12rem; }
+.tip-card p { color:#555; font-size:0.93rem; }
+.notes-hint { color:#666; font-size:0.9rem; margin-bottom:15px; }
+.notes-area { width:100%; min-height:220px; padding:15px; border:2px solid #d0dae6; border-radius:12px; font-size:1rem; background:#fff; color:#2c3e50; resize:vertical; outline:none; line-height:1.7; }
+.notes-area:focus { border-color:#2c7a9e; box-shadow:0 0 0 3px rgba(44,122,158,0.15); }
+.notes-footer { display:flex; justify-content:space-between; align-items:center; margin-top:12px; gap:10px; flex-wrap:wrap; font-size:0.85rem; color:#666; }
+.notes-footer .btn { padding:8px 18px; font-size:0.85rem; min-height:40px; }
+#notes-status { font-weight:600; color:#2c7a9e; }
+.pomodoro-box { background:#f8fafc; border-radius:16px; padding:35px 25px; border:1px solid #e0e7ef; text-align:center; }
+.pomodoro-mode { font-size:1.1rem; color:#1a5f7a; font-weight:600; margin-bottom:15px; }
+.pomodoro-timer { font-size:5rem; font-weight:800; color:#e74c3c; font-family:'Courier New',monospace; letter-spacing:3px; margin:20px 0; direction:ltr; }
+.pomodoro-actions { display:flex; justify-content:center; gap:12px; margin-bottom:25px; flex-wrap:wrap; }
+.pomodoro-modes { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; padding-top:20px; border-top:1px dashed #e0e7ef; }
+.pomo-mode-btn { background:#fff; border:2px solid #d0dae6; color:#1a5f7a; padding:9px 18px; border-radius:20px; font-size:0.85rem; cursor:pointer; font-weight:600; min-height:42px; }
+.pomo-mode-btn:hover { border-color:#2c7a9e; }
+.pomo-mode-btn.active { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; border-color:#2c7a9e; }
+.streak-row { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:40px 0; }
+.streak-badge { background:linear-gradient(135deg,#ff6b6b,#ee5253); color:#fff; border-radius:20px; padding:28px 20px; text-align:center; box-shadow:0 10px 30px rgba(238,82,83,0.3); }
+.streak-badge .fire { font-size:3rem; margin-bottom:10px; }
+.streak-badge .num { font-size:3rem; font-weight:800; line-height:1; }
+.streak-badge .lbl { font-size:0.9rem; margin-top:6px; font-weight:600; }
+.quote-box { background:#fff; border-radius:20px; padding:28px 30px; box-shadow:0 10px 30px rgba(0,0,0,0.08); border-right:4px solid #2c7a9e; display:flex; align-items:center; gap:20px; }
+.quote-box .q-icon { font-size:2.5rem; flex-shrink:0; }
+.quote-box .q-text { font-size:1.05rem; color:#1a5f7a; font-weight:600; font-style:italic; }
+.todo-add-row { display:flex; gap:10px; margin-bottom:20px; }
+.todo-add-row input { flex:1; padding:12px 15px; border:2px solid #d0dae6; border-radius:10px; font-size:1rem; background:#fff; min-height:44px; }
+.todo-add-row input:focus { border-color:#2c7a9e; outline:none; }
+.todo-list { list-style:none; }
+.todo-item { display:flex; align-items:center; gap:12px; padding:14px 16px; background:#fff; border:2px solid #e0e7ef; border-radius:10px; margin-bottom:10px; }
+.todo-item.done { opacity:0.55; }
+.todo-item.done .todo-text { text-decoration:line-through; }
+.todo-item input[type="checkbox"] { width:22px; height:22px; accent-color:#2c7a9e; }
+.todo-text { flex:1; }
+.todo-del { background:transparent; border:none; color:#e74c3c; font-size:1.3rem; cursor:pointer; padding:4px 8px; }
+.todo-empty { text-align:center; color:#94a3b8; padding:25px; }
+.todo-counter { margin-top:15px; font-size:0.9rem; color:#1a5f7a; font-weight:600; text-align:center; }
+.goal-box { background:#fff; border-radius:16px; padding:25px; border:1px solid #e0e7ef; }
+.goal-input-row { display:flex; gap:10px; margin-bottom:20px; flex-wrap:wrap; }
+.goal-input-row input { padding:12px 15px; border:2px solid #d0dae6; border-radius:10px; font-size:1rem; min-height:44px; }
+.goal-input-row input[type="text"] { flex:2; min-width:200px; }
+.goal-input-row input[type="number"] { flex:1; min-width:100px; }
+.goal-today { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; border-radius:16px; padding:25px; text-align:center; margin-top:20px; }
+.goal-today h3 { font-size:1.3rem; margin-bottom:10px; }
+.goal-today .goal-hours { font-size:2rem; font-weight:800; }
+.goal-history h4 { color:#1a5f7a; margin-bottom:12px; margin-top:20px; }
+.goal-history-item { display:flex; justify-content:space-between; padding:10px 15px; background:#f8fafc; border-radius:8px; margin-bottom:6px; font-size:0.9rem; }
+.goal-history-item.done { background:#e8f5e9; color:#2e7d32; }
+.grade-row { display:flex; align-items:center; gap:12px; padding:10px 14px; background:#fff; border:2px solid #e0e7ef; border-radius:10px; margin-bottom:10px; }
+.grade-row label { flex:1; font-weight:600; color:#1a5f7a; font-size:0.95rem; }
+.grade-row .coef-tag { background:#f0f4f8; color:#666; padding:3px 10px; border-radius:20px; font-size:0.8rem; font-weight:600; }
+.grade-row input[type="number"] { width:90px; padding:8px 10px; border:2px solid #d0dae6; border-radius:8px; text-align:center; font-size:1rem; }
+.grade-row input[type="number"]:disabled { opacity:0.4; cursor:not-allowed; background:#f0f4f8; }
+.calc-result-box { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; border-radius:16px; padding:28px; text-align:center; margin-top:25px; }
+.calc-result-box .avg { font-size:3.5rem; font-weight:800; line-height:1; }
+.calc-result-box .total { font-size:0.85rem; margin-top:12px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.2); }
+.special-subjects-wrap { margin-top:20px; padding-top:15px; border-top:2px dashed #e0e7ef; }
+.special-subjects-title { color:#666; font-size:0.9rem; margin-bottom:12px; font-weight:600; }
+.exempt-check { display:inline-flex; align-items:center; gap:6px; font-size:0.85rem; color:#e74c3c; font-weight:600; cursor:pointer; white-space:nowrap; padding:6px 12px; border-radius:8px; background:#fff5f5; border:2px solid #fecaca; min-height:36px; }
+.exempt-check:hover { background:#fee; border-color:#f87171; }
+.exempt-check input { width:18px; height:18px; accent-color:#e74c3c; cursor:pointer; margin:0; flex-shrink:0; }
+.stats-row { display:grid; grid-template-columns:repeat(3,1fr); gap:15px; margin-top:25px; }
+.stat-card { background:#fff; border-radius:12px; padding:20px 12px; text-align:center; border:2px solid #e0e7ef; }
+.stat-card .num { font-size:2rem; font-weight:800; color:#2c7a9e; line-height:1; }
+.stat-card .lbl { font-size:0.82rem; color:#666; margin-top:6px; font-weight:600; }
+.sim-box { background:#f8fafc; border-radius:16px; padding:25px; border:1px solid #e0e7ef; text-align:center; }
+.sim-timer { font-size:4.5rem; font-weight:800; color:#e74c3c; font-family:'Courier New',monospace; letter-spacing:3px; margin:20px 0; direction:ltr; }
+.sim-warning { background:#fef3c7; color:#92400e; padding:12px 16px; border-radius:10px; margin:15px 0; font-weight:600; display:none; }
+.sim-warning.show { display:block; }
+.sim-warning.danger { background:#fee; color:#991b1b; }
+.track-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; }
+.track-card { background:#fff; border-radius:14px; padding:20px; border:2px solid #e0e7ef; }
+.track-card h4 { color:#1a5f7a; margin-bottom:12px; font-size:1.05rem; display:flex; justify-content:space-between; gap:8px; }
+.track-progress { width:100%; height:10px; background:#e0e7ef; border-radius:10px; overflow:hidden; margin-bottom:12px; }
+.track-progress-fill { height:100%; background:linear-gradient(90deg,#4facfe,#00f2fe); border-radius:10px; transition:width 0.4s; }
+.track-chapters { display:flex; flex-direction:column; gap:6px; }
+.track-chapter { display:flex; align-items:center; gap:10px; padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.88rem; cursor:pointer; }
+.track-chapter.done { background:#e8f5e9; }
+.track-chapter.done .ch-name { text-decoration:line-through; color:#2e7d32; }
+.track-chapter input { width:18px; height:18px; accent-color:#2c7a9e; }
+.points-display { background:linear-gradient(135deg,#f39c12,#e67e22); color:#fff; border-radius:16px; padding:25px; text-align:center; margin-bottom:20px; }
+.points-display .num { font-size:3.5rem; font-weight:800; line-height:1; }
+.badges-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:14px; }
+.badge-item { background:#fff; border-radius:14px; padding:20px 12px; text-align:center; border:2px solid #e0e7ef; }
+.badge-item.earned { border-color:#4facfe; background:linear-gradient(135deg,#eaf4fb,#fff); }
+.badge-item:not(.earned) { opacity:0.45; filter:grayscale(1); }
+.badge-item .icon { font-size:2.5rem; margin-bottom:8px; display:block; }
+.badge-item .name { font-size:0.82rem; font-weight:600; color:#1a5f7a; }
+.calendar-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:10px; }
+.calendar-header h3 { font-size:1.3rem; color:#1a5f7a; }
+.calendar-nav { display:flex; gap:8px; }
+.calendar-nav button { background:#fff; border:2px solid #2c7a9e; color:#1a5f7a; padding:6px 14px; border-radius:20px; cursor:pointer; font-weight:600; min-height:40px; }
+.calendar-nav button:hover { background:#1a5f7a; color:#fff; }
+.calendar-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:6px; }
+.calendar-day-name { text-align:center; font-weight:700; color:#1a5f7a; padding:10px 4px; font-size:0.85rem; }
+.calendar-day { aspect-ratio:1; background:#f8fafc; border-radius:8px; padding:6px; display:flex; align-items:center; justify-content:center; font-size:0.85rem; color:#555; border:2px solid transparent; }
+.calendar-day.other-month { opacity:0.3; }
+.calendar-day.today { border-color:#e74c3c; background:#fff5f5; font-weight:700; color:#e74c3c; }
+.calendar-day.has-activity { background:linear-gradient(135deg,#eaf4fb,#d0e8f7); border-color:#4facfe; }
+.data-actions { display:grid; grid-template-columns:1fr 1fr; gap:15px; margin-top:20px; }
+.data-card { background:#fff; border-radius:14px; padding:25px; text-align:center; border:2px solid #e0e7ef; }
+.data-card h4 { color:#1a5f7a; margin-bottom:10px; }
+.data-card p { color:#666; font-size:0.88rem; margin-bottom:15px; }
+.file-input { display:none; }
+.sci-calc { background:#1e293b; border-radius:16px; padding:20px; max-width:420px; margin:0 auto; }
+.sci-display { background:#0f172a; color:#4facfe; font-family:'Courier New',monospace; font-size:1.6rem; padding:15px; border-radius:10px; text-align:left; direction:ltr; margin-bottom:15px; min-height:70px; word-wrap:break-word; }
+.sci-buttons { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; }
+.sci-btn { background:#334155; color:#fff; border:none; padding:14px 4px; border-radius:8px; font-size:0.9rem; cursor:pointer; font-weight:600; min-height:48px; }
+.sci-btn:hover { background:#475569; }
+.sci-btn.op { background:#2c7a9e; }
+.sci-btn.eq { background:#e74c3c; }
+.sci-btn.fn { background:#7c3aed; font-size:0.75rem; }
+.sci-btn.clr { background:#dc2626; }
+.quiz-q { background:#fff; border-radius:12px; padding:20px; margin-bottom:15px; border:2px solid #e0e7ef; }
+.quiz-q h4 { color:#1a5f7a; margin-bottom:12px; font-size:1rem; }
+.quiz-opt { display:block; padding:10px 14px; background:#f8fafc; border-radius:8px; margin-bottom:8px; cursor:pointer; border:2px solid transparent; }
+.quiz-opt:hover { background:#eaf4fb; }
+.quiz-opt.correct { background:#e8f5e9; border-color:#2e7d32; color:#2e7d32; font-weight:600; }
+.quiz-opt.wrong { background:#fee; border-color:#e74c3c; color:#991b1b; }
+.quiz-result { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; border-radius:14px; padding:25px; text-align:center; margin-top:20px; }
+.quiz-result .score { font-size:3rem; font-weight:800; }
+.guide-table td:first-child { font-weight:700; color:#1a5f7a; }
+footer { text-align:center; padding:25px 20px; margin-top:40px; color:#666; border-top:1px solid #e0e7ef; background:#fff; }
+footer strong { color:#1a5f7a; }
+.theme-toggle { position:fixed; bottom:25px; left:25px; width:55px; height:55px; border-radius:50%; background:#fff; border:2px solid #2c7a9e; color:#2c7a9e; font-size:1.6rem; cursor:pointer; box-shadow:0 6px 20px rgba(44,122,158,0.35); z-index:998; display:flex; align-items:center; justify-content:center; }
+.theme-toggle:hover { transform:scale(1.1) rotate(15deg); }
+
+/* Dark mode */
+body.dark-mode { background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%); color:#e2e8f0; }
+body.dark-mode header { background:linear-gradient(135deg,#0f172a 0%,#1e3a5f 50%,#0f172a 100%); }
+body.dark-mode nav { background:#1e293b; }
+body.dark-mode nav ul li a { color:#93c5fd; }
+body.dark-mode nav ul li a:hover, body.dark-mode nav ul li a.active { background:#334155; color:#4facfe; }
+body.dark-mode .welcome, body.dark-mode .countdown-section, body.dark-mode .content-section, body.dark-mode .section-card, body.dark-mode .resource-card, body.dark-mode .grade-input { background:#1e293b; color:#e2e8f0; }
+body.dark-mode .calculator-box { background:#0f172a; border-color:#334155; }
+body.dark-mode .welcome h2, body.dark-mode .countdown-section h2, body.dark-mode .content-section h2, body.dark-mode .section-card h3, body.dark-mode .resource-card h3, body.dark-mode .info-box h4, body.dark-mode .form-group label { color:#93c5fd; }
+body.dark-mode .welcome p, body.dark-mode .section-card p, body.dark-mode .resource-card p, body.dark-mode .info-box p, body.dark-mode .countdown-section .subtitle { color:#cbd5e1; }
+body.dark-mode .form-group select, body.dark-mode .form-group input { background:#0f172a; border-color:#334155; color:#e2e8f0; }
+body.dark-mode .exam-table { background:#1e293b; }
+body.dark-mode .exam-table th, body.dark-mode .exam-table td { border-bottom-color:#334155; color:#e2e8f0; }
+body.dark-mode .exam-table tbody tr:nth-child(even) { background:#0f172a; }
+body.dark-mode .countdown-message { background:#334155; color:#93c5fd; }
+body.dark-mode .quote-box, body.dark-mode .todo-item, body.dark-mode .goal-box, body.dark-mode .grade-row, body.dark-mode .stat-card { background:#1e293b; border-color:#334155; color:#e2e8f0; }
+body.dark-mode .quote-box .q-text { color:#93c5fd; }
+body.dark-mode .todo-add-row input, body.dark-mode .grade-row input, body.dark-mode .goal-input-row input { background:#0f172a; border-color:#334155; color:#e2e8f0; }
+body.dark-mode .todo-text { color:#e2e8f0; }
+body.dark-mode .sim-box, body.dark-mode .track-card, body.dark-mode .badge-item, body.dark-mode .data-card, body.dark-mode .quiz-q { background:#1e293b; border-color:#334155; color:#e2e8f0; }
+body.dark-mode .track-chapter { background:#0f172a; color:#cbd5e1; }
+body.dark-mode .track-chapter.done { background:#1e3a2e; }
+body.dark-mode .track-chapter.done .ch-name { color:#86efac; }
+body.dark-mode .calendar-day { background:#0f172a; color:#cbd5e1; }
+body.dark-mode .calendar-day.today { background:#3a1e1e; color:#f87171; }
+body.dark-mode .calendar-day.has-activity { background:linear-gradient(135deg,#1e3a5f,#0f172a); }
+body.dark-mode .calendar-nav button { background:#1e293b; color:#93c5fd; border-color:#4facfe; }
+body.dark-mode .quiz-opt { background:#0f172a; color:#cbd5e1; }
+body.dark-mode .quiz-opt.correct { background:#1e3a2e; color:#86efac; }
+body.dark-mode .quiz-opt.wrong { background:#3a1e1e; color:#fca5a5; }
+body.dark-mode .goal-history-item { background:#0f172a; color:#cbd5e1; }
+body.dark-mode .goal-history-item.done { background:#1e3a2e; color:#86efac; }
+body.dark-mode .theme-toggle { background:#1e293b; border-color:#4facfe; color:#fbbf24; }
+body.dark-mode .btn-outline { color:#93c5fd; border-color:#4facfe; }
+body.dark-mode footer { color:#94a3b8; border-top-color:#334155; background:#1e293b; }
+body.dark-mode footer strong { color:#93c5fd; }
+body.dark-mode .stat-card .num, body.dark-mode .track-card h4, body.dark-mode .data-card h4, body.dark-mode .quiz-q h4 { color:#93c5fd; }
+body.dark-mode .special-subjects-title { color:#94a3b8; }
+body.dark-mode .exempt-check { background:#3a1e1e; border-color:#f87171; color:#fca5a5; }
+body.dark-mode .grade-row input[type="number"]:disabled { background:#0f172a; color:#94a3b8; }
+body.dark-mode .resource-chips a { background:#0f172a; color:#93c5fd; border-color:#334155; }
+body.dark-mode .resource-years a { background:#0f172a; color:#93c5fd; border-color:#334155; }
+body.dark-mode .resource-years a.recent { background:linear-gradient(135deg,#1e3a5f,#2c7a9e); color:#fff; }
+
+/* Lab */
+.lab-tabs { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:20px; }
+.lab-tab { background:#eaf4fb; color:#1a5f7a; border:2px solid #cfe3ef; padding:9px 15px; border-radius:20px; cursor:pointer; font-weight:600; font-size:0.86rem; min-height:40px; transition:all 0.2s; }
+.lab-tab:hover { border-color:#2c7a9e; }
+.lab-tab.active { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; border-color:#2c7a9e; }
+.lab-pane { display:none; }
+.lab-pane.active { display:block; animation:fadeIn 0.3s; }
+.fc-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:14px; }
+.fc-card { background:#fff; border-radius:14px; padding:22px 18px; min-height:150px; display:flex; flex-direction:column; justify-content:center; text-align:center; cursor:pointer; box-shadow:0 4px 15px rgba(0,0,0,0.08); transition:all 0.3s; border:2px solid #e0e7ef; }
+.fc-card:hover { transform:translateY(-4px); border-color:#4facfe; }
+.fc-card.flipped { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; border-color:#2c7a9e; }
+.fc-q { font-weight:700; font-size:1rem; color:#1a5f7a; }
+.fc-card.flipped .fc-q { color:#fff; }
+.fc-a { margin-top:10px; font-size:0.92rem; padding-top:10px; border-top:1px dashed rgba(255,255,255,0.3); }
+.fc-actions { display:flex; gap:6px; margin-top:10px; justify-content:center; }
+.fc-btn { background:rgba(255,255,255,0.2); border:1px solid currentColor; color:inherit; padding:4px 10px; border-radius:12px; cursor:pointer; font-size:0.78rem; font-weight:600; }
+.search-modal { position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:1001; display:none; align-items:flex-start; justify-content:center; padding-top:80px; backdrop-filter:blur(3px); }
+.search-modal.open { display:flex; animation:fadeIn 0.2s; }
+.search-box { background:#fff; border-radius:16px; width:92%; max-width:600px; max-height:80vh; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 20px 60px rgba(0,0,0,0.3); }
+.search-box input { border:none; padding:18px 22px; font-size:1.05rem; border-bottom:2px solid #e0e7ef; outline:none; direction:rtl; background:#fff; color:#2c3e50; }
+.search-box input:focus { border-bottom-color:#4facfe; }
+.search-results { overflow-y:auto; max-height:60vh; }
+.search-result { padding:12px 22px; border-bottom:1px solid #eef2f7; cursor:pointer; }
+.search-result:hover { background:#eaf4fb; }
+.search-result strong { color:#1a5f7a; display:block; font-size:0.95rem; }
+.search-result small { color:#666; font-size:0.82rem; }
+.search-empty { padding:30px; text-align:center; color:#94a3b8; }
+.search-fab { position:fixed; bottom:25px; left:95px; width:50px; height:50px; border-radius:50%; background:#fff; border:2px solid #2c7a9e; color:#2c7a9e; font-size:1.3rem; cursor:pointer; box-shadow:0 4px 15px rgba(44,122,158,0.35); z-index:997; display:flex; align-items:center; justify-content:center; transition:all 0.2s; }
+.search-fab:hover { transform:scale(1.1); background:#2c7a9e; color:#fff; }
+.theme-picker { position:fixed; top:12px; right:15px; z-index:1002; }
+.theme-picker-btn { width:44px; height:44px; border-radius:50%; background:#fff; border:2px solid #2c7a9e; color:#2c7a9e; font-size:1.1rem; cursor:pointer; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 15px rgba(44,122,158,0.3); transition:all 0.2s; }
+.theme-picker-btn:hover { transform:scale(1.1); }
+.theme-options { display:none; position:absolute; top:55px; right:0; background:#fff; border-radius:12px; padding:12px; box-shadow:0 8px 25px rgba(0,0,0,0.2); flex-direction:column; gap:8px; min-width:170px; }
+.theme-options.open { display:flex; }
+.theme-dot { display:flex; align-items:center; gap:8px; padding:6px 10px; border-radius:8px; cursor:pointer; font-size:0.85rem; font-weight:600; color:#2c3e50; background:transparent; border:none; }
+.theme-dot:hover { background:#eaf4fb; }
+.theme-dot .dot { width:22px; height:22px; border-radius:50%; border:2px solid transparent; flex-shrink:0; }
+.theme-dot.active .dot { border-color:#1a5f7a; }
+.profile-card { background:#fff; border-radius:20px; padding:35px 25px; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.08); }
+.profile-avatar { width:100px; height:100px; border-radius:50%; background:linear-gradient(135deg,#4facfe,#00f2fe); margin:0 auto 18px; display:flex; align-items:center; justify-content:center; font-size:3rem; box-shadow:0 8px 25px rgba(79,172,254,0.4); cursor:pointer; }
+.profile-name { font-size:1.5rem; color:#1a5f7a; margin-bottom:6px; font-weight:700; cursor:pointer; }
+.profile-stream { color:#666; margin-bottom:22px; font-size:0.95rem; }
+.profile-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:12px; margin-top:20px; }
+.profile-stat { background:#f8fafc; border-radius:12px; padding:14px; text-align:center; border:2px solid #e0e7ef; }
+.profile-stat .num { font-size:1.6rem; font-weight:800; color:#2c7a9e; line-height:1; }
+.profile-stat .lbl { font-size:0.78rem; color:#666; margin-top:4px; font-weight:600; }
+.profile-actions { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:22px; }
+.chart-bars { display:flex; align-items:flex-end; gap:8px; height:180px; padding:20px 15px 15px; background:#f8fafc; border-radius:12px; margin:15px 0; border:1px solid #e0e7ef; }
+.chart-bar { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; gap:6px; height:100%; }
+.chart-bar-fill { width:100%; background:linear-gradient(180deg,#4facfe,#2c7a9e); border-radius:6px 6px 0 0; min-height:4px; transition:height 0.6s; position:relative; }
+.chart-bar-fill .val { position:absolute; top:-20px; left:50%; transform:translateX(-50%); font-size:0.72rem; font-weight:700; color:#1a5f7a; }
+.chart-bar-label { font-size:0.7rem; color:#666; font-weight:600; }
+.sch-table { width:100%; border-collapse:collapse; background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,0.05); }
+.sch-table th, .sch-table td { padding:8px 6px; text-align:center; border:1px solid #e0e7ef; font-size:0.82rem; }
+.sch-table th { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; font-weight:600; }
+.sch-table td { height:52px; cursor:pointer; transition:all 0.2s; }
+.sch-table td:hover { background:#eaf4fb; }
+.sch-table td.filled { background:linear-gradient(135deg,#4facfe,#00f2fe); color:#fff; font-weight:600; font-size:0.78rem; }
+.glossary-item { padding:14px 18px; background:#fff; border-radius:10px; margin-bottom:8px; border-right:4px solid #2c7a9e; transition:all 0.2s; }
+.glossary-item:hover { transform:translateX(-4px); box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+.glossary-item h4 { color:#1a5f7a; margin-bottom:4px; font-size:1rem; }
+.glossary-item p { color:#555; font-size:0.9rem; margin:0; }
+.glossary-item .tag { display:inline-block; background:#eaf4fb; color:#1a5f7a; padding:2px 8px; border-radius:10px; font-size:0.72rem; font-weight:600; margin-bottom:6px; }
+.mindmap-box { background:#fff; border-radius:16px; padding:25px; min-height:400px; overflow-x:auto; }
+.mm-tree { display:flex; flex-direction:column; align-items:center; gap:30px; padding:20px; }
+.mm-root { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; padding:14px 24px; border-radius:14px; font-weight:700; font-size:1.05rem; box-shadow:0 6px 20px rgba(44,122,158,0.3); }
+.mm-branches { display:flex; gap:20px; flex-wrap:wrap; justify-content:center; }
+.mm-branch { display:flex; flex-direction:column; align-items:center; gap:12px; }
+.mm-node { background:#eaf4fb; color:#1a5f7a; padding:10px 18px; border-radius:12px; font-weight:600; font-size:0.9rem; border:2px solid #cfe3ef; }
+.mm-leaves { display:flex; flex-direction:column; gap:6px; align-items:center; }
+.mm-leaf { background:#f8fafc; color:#555; padding:6px 14px; border-radius:10px; font-size:0.82rem; border:1px solid #e0e7ef; }
+.lt-question { background:#fff; border-radius:12px; padding:18px; margin-bottom:12px; border:2px solid #e0e7ef; }
+.lt-question h4 { color:#1a5f7a; margin-bottom:10px; font-size:1rem; }
+.lt-opt { display:block; padding:10px 14px; background:#f8fafc; border-radius:8px; margin-bottom:6px; cursor:pointer; border:2px solid transparent; transition:all 0.2s; }
+.lt-opt:hover { background:#eaf4fb; }
+.lt-opt.selected { background:#eaf4fb; border-color:#2c7a9e; }
+.lt-result { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; border-radius:16px; padding:28px; text-align:center; margin-top:20px; }
+.lt-result .type { font-size:2.5rem; font-weight:800; margin-bottom:8px; }
+.cc-input { width:100%; padding:12px 15px; border:2px solid #d0dae6; border-radius:10px; font-size:1rem; margin-bottom:10px; min-height:44px; }
+.cc-result { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; border-radius:12px; padding:18px; text-align:center; margin-top:15px; }
+.cc-result .mass { font-size:2rem; font-weight:800; }
+body.dark-mode .fc-card, body.dark-mode .profile-card, body.dark-mode .profile-stat, body.dark-mode .glossary-item, body.dark-mode .mindmap-box, body.dark-mode .lt-question, body.dark-mode .sch-table td, body.dark-mode .chart-bars { background:#1e293b; border-color:#334155; color:#e2e8f0; }
+body.dark-mode .fc-q, body.dark-mode .profile-name, body.dark-mode .glossary-item h4, body.dark-mode .lt-question h4 { color:#93c5fd; }
+body.dark-mode .fc-card.flipped { background:linear-gradient(135deg,#1e3a5f,#2c7a9e); }
+body.dark-mode .lab-tab { background:#0f172a; color:#93c5fd; border-color:#334155; }
+body.dark-mode .lab-tab.active { background:linear-gradient(135deg,#1e3a5f,#2c7a9e); color:#fff; border-color:#4facfe; }
+body.dark-mode .search-box { background:#1e293b; }
+body.dark-mode .search-box input { background:#0f172a; color:#e2e8f0; border-bottom-color:#334155; }
+body.dark-mode .search-result { border-bottom-color:#334155; }
+body.dark-mode .search-result:hover { background:#334155; }
+body.dark-mode .search-result strong { color:#93c5fd; }
+body.dark-mode .search-result small { color:#94a3b8; }
+body.dark-mode .search-fab { background:#1e293b; border-color:#4facfe; color:#fbbf24; }
+body.dark-mode .theme-picker-btn { background:#1e293b; border-color:#4facfe; color:#fbbf24; }
+body.dark-mode .theme-options { background:#1e293b; }
+body.dark-mode .theme-dot { color:#e2e8f0; }
+body.dark-mode .theme-dot:hover { background:#334155; }
+body.dark-mode .chart-bars { background:#0f172a; }
+body.dark-mode .sch-table th { background:linear-gradient(135deg,#0f172a,#1e3a5f); }
+body.dark-mode .sch-table td.filled { background:linear-gradient(135deg,#1e3a5f,#4facfe); }
+body.dark-mode .mm-root { background:linear-gradient(135deg,#1e3a5f,#4facfe); }
+body.dark-mode .mm-node { background:#0f172a; color:#93c5fd; border-color:#334155; }
+body.dark-mode .mm-leaf { background:#1e293b; color:#cbd5e1; border-color:#334155; }
+body.dark-mode .lt-opt { background:#0f172a; color:#cbd5e1; }
+body.dark-mode .lt-opt:hover, body.dark-mode .lt-opt.selected { background:#1e3a5f; border-color:#4facfe; }
+body.dark-mode .cc-input { background:#0f172a; border-color:#334155; color:#e2e8f0; }
+
+/* AI */
+.ai-fab { position:fixed; bottom:25px; right:25px; width:60px; height:60px; border-radius:50%; background:linear-gradient(135deg,#4facfe,#00f2fe); color:#fff; border:none; font-size:1.7rem; cursor:pointer; box-shadow:0 8px 25px rgba(79,172,254,0.45); z-index:999; transition:all 0.3s; display:flex; align-items:center; justify-content:center; }
+.ai-fab:hover { transform:scale(1.1) rotate(-8deg); }
+.ai-chat { position:fixed; bottom:95px; right:25px; width:380px; max-width:calc(100vw - 30px); height:560px; max-height:calc(100vh - 120px); background:#fff; border-radius:20px; box-shadow:0 20px 60px rgba(0,0,0,0.25); z-index:1000; display:flex; flex-direction:column; overflow:hidden; transform:scale(0.85) translateY(20px); opacity:0; pointer-events:none; transition:all 0.3s; transform-origin:bottom right; }
+.ai-chat.open { transform:scale(1) translateY(0); opacity:1; pointer-events:auto; }
+.ai-header { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; padding:14px 18px; display:flex; justify-content:space-between; align-items:center; flex-shrink:0; }
+.ai-header-info { display:flex; align-items:center; gap:12px; }
+.ai-avatar { width:40px; height:40px; border-radius:50%; background:rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; font-size:1.4rem; }
+.ai-title { font-weight:700; font-size:1rem; }
+.ai-status { font-size:0.78rem; opacity:0.85; display:flex; align-items:center; gap:5px; }
+.ai-status::before { content:''; width:8px; height:8px; background:#4ade80; border-radius:50%; }
+.ai-close { background:rgba(255,255,255,0.2); border:none; color:#fff; width:34px; height:34px; border-radius:50%; cursor:pointer; font-size:1rem; display:flex; align-items:center; justify-content:center; }
+.ai-messages { flex:1; overflow-y:auto; padding:16px; display:flex; flex-direction:column; gap:10px; background:#f8fafc; }
+.ai-msg { max-width:85%; padding:10px 14px; border-radius:15px; font-size:0.93rem; line-height:1.55; word-wrap:break-word; }
+.ai-msg.bot { background:#fff; color:#2c3e50; align-self:flex-start; border-bottom-right-radius:4px; box-shadow:0 2px 6px rgba(0,0,0,0.06); }
+.ai-msg.user { background:linear-gradient(135deg,#1a5f7a,#2c7a9e); color:#fff; align-self:flex-end; border-bottom-left-radius:4px; }
+.ai-msg.typing { background:#fff; padding:12px 18px; align-self:flex-start; display:flex; gap:4px; align-items:center; box-shadow:0 2px 6px rgba(0,0,0,0.06); }
+.ai-msg.typing span { width:8px; height:8px; background:#94a3b8; border-radius:50%; animation:ai-bounce 1.4s infinite; }
+.ai-msg.typing span:nth-child(2) { animation-delay:0.2s; }
+.ai-msg.typing span:nth-child(3) { animation-delay:0.4s; }
+@keyframes ai-bounce { 0%,60%,100% { transform:translateY(0); opacity:0.4; } 30% { transform:translateY(-8px); opacity:1; } }
+.ai-quick { display:flex; gap:6px; padding:8px 12px; flex-wrap:wrap; border-top:1px solid #e0e7ef; background:#fff; flex-shrink:0; }
+.ai-quick:empty { display:none; }
+.ai-quick button { background:#eaf4fb; color:#1a5f7a; border:1px solid #cfe3ef; padding:6px 12px; border-radius:20px; font-size:0.82rem; font-weight:600; cursor:pointer; }
+.ai-input-bar { display:flex; gap:8px; padding:12px; border-top:1px solid #e0e7ef; background:#fff; flex-shrink:0; }
+.ai-input-bar input { flex:1; padding:11px 14px; border:2px solid #d0dae6; border-radius:25px; font-size:0.95rem; outline:none; min-height:42px; }
+.ai-input-bar button { width:44px; height:44px; border-radius:50%; border:none; background:linear-gradient(135deg,#4facfe,#00f2fe); color:#fff; cursor:pointer; font-size:1.1rem; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+body.dark-mode .ai-chat { background:#1e293b; }
+body.dark-mode .ai-messages { background:#0f172a; }
+body.dark-mode .ai-msg.bot { background:#334155; color:#e2e8f0; }
+body.dark-mode .ai-msg.typing { background:#334155; }
+body.dark-mode .ai-input-bar { background:#1e293b; border-top-color:#334155; }
+body.dark-mode .ai-input-bar input { background:#0f172a; border-color:#334155; color:#e2e8f0; }
+body.dark-mode .ai-quick { background:#1e293b; border-top-color:#334155; }
+body.dark-mode .ai-quick button { background:#0f172a; color:#93c5fd; border-color:#334155; }
+
+
+/* Dark mode contrast */
+body.dark-mode .info-box, body.dark-mode .pomodoro-box, body.dark-mode .progress-wrap { background:#0f172a; }
+body.dark-mode .info-box h4, body.dark-mode .content-section h3, body.dark-mode .calendar-header h3, body.dark-mode .calendar-day-name, body.dark-mode .todo-counter, body.dark-mode .badge-item .name { color:#93c5fd !important; }
+body.dark-mode .info-box p, body.dark-mode .countdown-date, body.dark-mode .data-card p, body.dark-mode .stat-card .lbl, body.dark-mode .profile-stat .lbl, body.dark-mode .profile-stream, body.dark-mode .points-display + .badges-grid + .info-box p { color:#cbd5e1 !important; }
+body.dark-mode .btn-outline { color:#93c5fd !important; }
+body.dark-mode .progress-header, body.dark-mode .pomodoro-mode { color:#93c5fd; }
+
+body { -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; }
+input, textarea { -webkit-user-select:text; user-select:text; -webkit-touch-callout:default; }
+
+@media print { body, body.dark-mode { background:#fff !important; color:#000 !important; } .theme-toggle, nav, footer, .ai-fab, .ai-chat, .search-fab, .theme-picker { display:none !important; } }
+@media (max-width:768px) {
+  .container { padding:0 14px; }
+  .calendar-grid { gap:3px; }
+  .calendar-day-name { font-size:0.65rem; padding:8px 0; }
+  header h1 { font-size:1.9rem; }
+  nav ul { justify-content:flex-start; flex-wrap:nowrap; overflow-x:auto; }
+  nav ul li { flex:0 0 auto; }
+  nav ul li a { padding:14px 16px; font-size:0.85rem; white-space:nowrap; }
+  .welcome { padding:30px 18px; }
+  .welcome h2 { font-size:1.5rem; }
+  .countdown-section { padding:28px 14px; }
+  .countdown-circle { width:84px; height:84px; }
+  .countdown-circle .value { font-size:1.5rem; }
+  .content-section { padding:22px 16px; }
+  .content-section h2 { font-size:1.25rem; }
+  .grades-grid { grid-template-columns:1fr; }
+  .tips-grid { grid-template-columns:1fr; }
+  .resource-card { padding:22px 16px; }
+  .theme-toggle { width:48px; height:48px; font-size:1.35rem; bottom:16px; left:16px; }
+  .search-fab { bottom:20px; left:82px; width:44px; height:44px; font-size:1.1rem; }
+  .theme-picker { top:8px; right:8px; }
+  .theme-picker-btn { width:40px; height:40px; font-size:1rem; }
+  .streak-row { grid-template-columns:1fr; }
+  .quote-box { flex-direction:column; text-align:center; }
+  .stats-row { grid-template-columns:1fr; }
+  .data-actions { grid-template-columns:1fr; }
+  .pomodoro-timer { font-size:3.5rem; }
+  .sim-timer { font-size:3rem; }
+  .todo-add-row { flex-direction:column; }
+  .grade-row { flex-wrap:wrap; }
+  .grade-row label { flex:100%; }
+  .resource-years { grid-template-columns:repeat(3,1fr); }
+  .ai-fab { width:52px; height:52px; font-size:1.4rem; bottom:20px; right:20px; }
+  .ai-chat { bottom:82px; right:15px; width:calc(100vw - 30px); height:calc(100vh - 140px); }
+  .lab-tab { font-size:0.78rem; padding:8px 12px; }
+  .chart-bars { height:140px; }
+  .profile-avatar { width:80px; height:80px; font-size:2.5rem; }
+}
+@media (max-width:380px) {
+  header h1 { font-size:1.55rem; }
+  .countdown-circle { width:72px; height:72px; }
+  .countdown-circle .value { font-size:1.3rem; }
+  .sections-grid { grid-template-columns:1fr; }
+  .resource-years { grid-template-columns:repeat(2,1fr); }
+}
+</style>
+</head>
+<body>
+
+<button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" title="الوضع الليلي">🌙</button>
+<button class="search-fab" onclick="openSearch()" title="بحث (Ctrl+K)">🔍</button>
+<div class="theme-picker">
+  <button class="theme-picker-btn" onclick="toggleThemePicker()" title="الألوان">🎨</button>
+  <div class="theme-options" id="theme-options">
+    <button class="theme-dot active" onclick="setColorTheme('blue')"><span class="dot" style="background:linear-gradient(135deg,#1a5f7a,#2c7a9e);"></span> أزرق</button>
+    <button class="theme-dot" onclick="setColorTheme('purple')"><span class="dot" style="background:linear-gradient(135deg,#7c3aed,#a855f7);"></span> بنفسجي</button>
+    <button class="theme-dot" onclick="setColorTheme('green')"><span class="dot" style="background:linear-gradient(135deg,#059669,#10b981);"></span> أخضر</button>
+    <button class="theme-dot" onclick="setColorTheme('pink')"><span class="dot" style="background:linear-gradient(135deg,#be185d,#ec4899);"></span> وردي</button>
+    <button class="theme-dot" onclick="setColorTheme('orange')"><span class="dot" style="background:linear-gradient(135deg,#c2410c,#f97316);"></span> برتقالي</button>
+  </div>
+</div>
+
+<header>
+  <h1>📍 موقع بكالوريا الجزائر</h1>
+  <p>موقعك الشامل نحو النجاح</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#" class="nav-link active" onclick="showPage('home', this); return false;">🏠 الرئيسية</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('planner', this); return false;">🗓️ الجدول</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('calculator', this); return false;">🧮 المعدل</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('todos', this); return false;">✅ مهامي</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('goals', this); return false;">🎯 أهدافي</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('pomodoro', this); return false;">🍅 بومودورو</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('sim', this); return false;">⏱️ محاكاة</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('track', this); return false;">📊 التتبع</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('points', this); return false;">🏆 نقاطي</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('calendar', this); return false;">📅 التقويم</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('exams', this); return false;">📆 المواعيد</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('pdfs', this); return false;">📁 ملفات</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('tips', this); return false;">💡 نصائح</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('notes', this); return false;">📝 ملاحظاتي</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('scicalc', this); return false;">🔬 حاسبة</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('data', this); return false;">💾 البيانات</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('quiz', this); return false;">❓ اختبار</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('guide', this); return false;">📖 دليل</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('lab', this); return false;">🛠️ المختبر</a></li>
+    <li><a href="#" class="nav-link" onclick="showPage('profile', this); return false;">👤 ملفي</a></li>
+  </ul>
+</nav>
+
+<!-- الرئيسية -->
+<div class="page active" id="page-home">
+  <div class="container">
+    <section class="welcome">
+      <h2>مرحبًا بك في موقع بكالوريا الجزائر</h2>
+      <p>موقعك الشامل لمتابعة <span class="highlight">العداد التنازلي</span> وتنظيم مراجعتك بذكاء.</p>
+    </section>
+    <section class="streak-row">
+      <div class="streak-badge"><div class="fire">🔥</div><div class="num" id="streak-num">1</div><div class="lbl">يوم متتالي من المراجعة</div></div>
+      <div class="quote-box"><div class="q-icon">💬</div><div class="q-text" id="quote-text">النجاح ليس صدفة.</div></div>
+    </section>
+    <section class="countdown-section">
+      <h2>⏳ العداد التنازلي للبكالوريا</h2>
+      <div class="countdown-grid">
+        <div class="countdown-circle days"><span class="value" id="cd-days">--</span><span class="label">يوم</span></div>
+        <div class="countdown-circle hours"><span class="value" id="cd-hours">--</span><span class="label">ساعة</span></div>
+        <div class="countdown-circle minutes"><span class="value" id="cd-minutes">--</span><span class="label">دقيقة</span></div>
+        <div class="countdown-circle seconds"><span class="value" id="cd-seconds">--</span><span class="label">ثانية</span></div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-header"><span>📊 نسبة الوقت المتبقي</span><span class="progress-percent" id="cd-percent">--%</span></div>
+        <div class="progress-bar"><div class="progress-fill" id="cd-progress"></div></div>
+        <div class="progress-dates"><span id="cd-start-date">بداية السنة</span><span id="cd-end-date">يوم البكالوريا</span></div>
+      </div>
+      <div class="countdown-message" id="cd-message">💪 اجتهد!</div>
+      <div class="countdown-actions"><a href="#" class="btn btn-primary" onclick="openPlanner(); return false;">🗓️ اصنع جدول مراجعتك</a></div>
+      <div class="countdown-date">تاريخ البكالوريا: <strong id="cd-date">--</strong></div>
+    </section>
+    <section class="sections-grid">
+      <div class="section-card" onclick="openPlannerWithStream('sciences')"><span class="icon">🔬</span><h3>العلوم التجريبية</h3><p>جدول مراجعة مخصص</p></div>
+      <div class="section-card" onclick="openPlannerWithStream('math')"><span class="icon">📐</span><h3>الرياضيات</h3><p>جدول مراجعة مخصص</p></div>
+      <div class="section-card" onclick="openPlannerWithStream('tech')"><span class="icon">⚙️</span><h3>تقني رياضي</h3><p>جدول مراجعة مخصص</p></div>
+      <div class="section-card" onclick="openPlannerWithStream('gestion')"><span class="icon">📊</span><h3>تسيير واقتصاد</h3><p>جدول مراجعة مخصص</p></div>
+      <div class="section-card" onclick="openPlannerWithStream('lettres')"><span class="icon">📚</span><h3>آداب وفلسفة</h3><p>جدول مراجعة مخصص</p></div>
+      <div class="section-card" onclick="openPlannerWithStream('langues')"><span class="icon">🌍</span><h3>لغات أجنبية</h3><p>جدول مراجعة مخصص</p></div>
+    </section>
+  </div>
+</div>
+
+<!-- الجدول -->
+<div class="page" id="page-planner">
+  <div class="container">
+    <section class="content-section">
+      <h2>🗓️ جدول المراجعة الذكي</h2>
+      <div class="calculator-box">
+        <div class="form-group">
+          <label for="pl-stream">🎓 الشعبة:</label>
+          <select id="pl-stream" onchange="plLoadSubjects()">
+            <option value="">-- اختر شعبتك --</option>
+            <option value="sciences">العلوم التجريبية</option>
+            <option value="math">الرياضيات</option>
+            <option value="tech">تقني رياضي</option>
+            <option value="gestion">تسيير واقتصاد</option>
+            <option value="lettres">آداب وفلسفة</option>
+            <option value="langues">لغات أجنبية</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="pl-hours">⏰ كم ساعة تراجع في اليوم؟</label>
+          <select id="pl-hours">
+            <option value="2">ساعتان</option>
+            <option value="3" selected>3 ساعات</option>
+            <option value="4">4 ساعات</option>
+            <option value="5">5 ساعات</option>
+            <option value="6">6 ساعات</option>
+          </select>
+        </div>
+        <div id="pl-subjects"></div>
+        <div style="text-align:center; margin-top:25px;">
+          <button class="btn btn-primary" id="pl-btn" onclick="plGenerate()" style="display:none;">✅ اصنع جدولي</button>
+        </div>
+        <div id="pl-result" style="margin-top:25px;"></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- حاسبة المعدل -->
+<div class="page" id="page-calculator">
+  <div class="container">
+    <section class="content-section">
+      <h2>🧮 حاسبة معدل البكالوريا</h2>
+      <div class="info-box"><h4>💡 كيف تعمل؟</h4><p>اختر شعبتك، أدخل نقاطك (0-20)، وسنحسب المعدل المرجّح. المواد الخاصة (التربية البدنية واللغة الأمازيغية) تُضاف تلقائيًا مع خيار "معفى".</p></div>
+      <div class="calculator-box" style="margin-top:20px;">
+        <div class="form-group">
+          <label for="calc-stream">🎓 الشعبة:</label>
+          <select id="calc-stream" onchange="calcLoadSubjects()">
+            <option value="">-- اختر --</option>
+            <option value="sciences">العلوم التجريبية</option>
+            <option value="math">الرياضيات</option>
+            <option value="tech">تقني رياضي</option>
+            <option value="gestion">تسيير واقتصاد</option>
+            <option value="lettres">آداب وفلسفة</option>
+            <option value="langues">لغات أجنبية</option>
+          </select>
+        </div>
+        <div id="calc-subjects"></div>
+        <div id="calc-result"></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- مهامي -->
+<div class="page" id="page-todos">
+  <div class="container">
+    <section class="content-section">
+      <h2>✅ قائمة المهام</h2>
+      <div class="todo-add-row">
+        <input type="text" id="todo-input" placeholder="أضف مهمة..." onkeypress="if(event.key==='Enter') todoAdd()">
+        <button class="btn btn-primary" onclick="todoAdd()">➕ إضافة</button>
+      </div>
+      <ul class="todo-list" id="todo-list"></ul>
+      <div class="todo-counter" id="todo-counter"></div>
+    </section>
+  </div>
+</div>
+
+<!-- أهدافي -->
+<div class="page" id="page-goals">
+  <div class="container">
+    <section class="content-section">
+      <h2>🎯 أهدافي اليومية</h2>
+      <div class="goal-box">
+        <div class="goal-input-row">
+          <input type="text" id="goal-text" placeholder="هدف اليوم...">
+          <input type="number" id="goal-hours" placeholder="ساعات" min="1" max="12" value="3">
+          <button class="btn btn-primary" onclick="goalSave()">💾 حفظ</button>
+        </div>
+        <div id="goal-today"></div>
+        <div class="goal-history" id="goal-history"></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- بومودورو -->
+<div class="page" id="page-pomodoro">
+  <div class="container">
+    <section class="content-section">
+      <h2>🍅 مؤقّت بومودورو</h2>
+      <div class="pomodoro-box">
+        <div class="pomodoro-mode" id="pomo-mode">🎯 وقت العمل</div>
+        <div class="pomodoro-timer" id="pomo-timer">25:00</div>
+        <div class="pomodoro-actions">
+          <button class="btn btn-primary" id="pomo-start" onclick="pomoToggle()">▶️ ابدأ</button>
+          <button class="btn btn-outline" onclick="pomoReset()">🔄 إعادة</button>
+        </div>
+        <div class="pomodoro-modes">
+          <button class="pomo-mode-btn active" onclick="pomoSetMode('work',25,this)">🎯 عمل (25)</button>
+          <button class="pomo-mode-btn" onclick="pomoSetMode('short',5,this)">☕ قصيرة (5)</button>
+          <button class="pomo-mode-btn" onclick="pomoSetMode('long',15,this)">🛋️ طويلة (15)</button>
+        </div>
+        <div class="stats-row">
+          <div class="stat-card"><div class="num" id="pomo-stat-today">0</div><div class="lbl">جلسات اليوم</div></div>
+          <div class="stat-card"><div class="num" id="pomo-stat-total">0</div><div class="lbl">إجمالي الجلسات</div></div>
+          <div class="stat-card"><div class="num" id="pomo-stat-min">0</div><div class="lbl">دقيقة تركيز</div></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- محاكاة -->
+<div class="page" id="page-sim">
+  <div class="container">
+    <section class="content-section">
+      <h2>⏱️ محاكاة الامتحان</h2>
+      <div class="sim-box">
+        <div class="form-group" style="max-width:400px; margin:0 auto 20px;">
+          <label for="sim-subject">📚 اختر المادة:</label>
+          <select id="sim-subject" onchange="simUpdateDuration()">
+            <option value="">-- اختر --</option>
+            <option value="3.5">📖 اللغة العربية (3:30)</option>
+            <option value="4.5">📐 الرياضيات — شعبة الرياضيات (4:30)</option>
+            <option value="4">📐 الرياضيات — تقني رياضي (4:00)</option>
+            <option value="3.5">📐 الرياضيات — علوم وتسيير (3:30)</option>
+            <option value="2">📐 الرياضيات — آداب ولغات (2:00)</option>
+            <option value="3">⚛️ الفيزياء (3:00)</option>
+            <option value="3">🧬 علوم الطبيعة (3:00)</option>
+            <option value="2.5">🇫🇷 الفرنسية (2:30)</option>
+            <option value="2.5">🇬🇧 الإنجليزية (2:30)</option>
+            <option value="2.5">📜 التاريخ والجغرافيا (2:30)</option>
+            <option value="2">🕌 الإسلامية (2:00)</option>
+            <option value="2">🤔 الفلسفة (2:00)</option>
+          </select>
+        </div>
+        <div class="sim-warning" id="sim-warning">⚠️ تبقّى أقل من 10 دقائق!</div>
+        <div class="sim-timer" id="sim-timer">00:00:00</div>
+        <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+          <button class="btn btn-primary" id="sim-start" onclick="simToggle()">▶️ ابدأ</button>
+          <button class="btn btn-outline" onclick="simReset()">🔄 إعادة</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- التتبع -->
+<div class="page" id="page-track">
+  <div class="container">
+    <section class="content-section">
+      <h2>📊 تتبّع تقدّم المراجعة</h2>
+      <div class="form-group" style="max-width:400px; margin:20px 0;">
+        <label for="tr-stream">🎓 الشعبة:</label>
+        <select id="tr-stream" onchange="trLoad()">
+          <option value="">-- اختر --</option>
+          <option value="sciences">العلوم التجريبية</option>
+          <option value="math">الرياضيات</option>
+          <option value="tech">تقني رياضي</option>
+          <option value="gestion">تسيير واقتصاد</option>
+          <option value="lettres">آداب وفلسفة</option>
+          <option value="langues">لغات أجنبية</option>
+        </select>
+      </div>
+      <div class="track-grid" id="tr-grid"></div>
+    </section>
+  </div>
+</div>
+
+<!-- النقاط -->
+<div class="page" id="page-points">
+  <div class="container">
+    <section class="content-section">
+      <h2>🏆 نقاطي وشاراتي</h2>
+      <div class="points-display"><div class="num" id="pts-num">0</div><div class="lbl">نقطة</div></div>
+      <div class="badges-grid" id="badges-grid"></div>
+      <div class="info-box" style="margin-top:25px;"><h4>💡 كيف تكسب النقاط؟</h4><p>بومودورو = +10 · مهمة = +5 · هدف يومي = +20 · فصل مراجَع = +3 · بطاقة مراجعة = +2 · اختبار = +3/5</p></div>
+    </section>
+  </div>
+</div>
+
+<!-- التقويم -->
+<div class="page" id="page-calendar">
+  <div class="container">
+    <section class="content-section">
+      <h2>📅 تقويم النشاط</h2>
+      <div class="calculator-box">
+        <div class="calendar-header">
+          <h3 id="cal-month">--</h3>
+          <div class="calendar-nav"><button onclick="calPrev()">◀</button><button onclick="calNext()">▶</button></div>
+        </div>
+        <div class="calendar-grid" id="cal-grid"></div>
+        <p style="margin-top:15px; color:#666; font-size:0.85rem; text-align:center;">🔵 أيام النشاط</p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- المواعيد -->
+<div class="page" id="page-exams">
+  <div class="container">
+    <section class="content-section">
+      <h2>📆 مواعيد الامتحانات</h2>
+      <div class="info-box"><h4>📌 ملاحظة</h4><p>جدول تقديري واسترشادي. المواعيد الرسمية تُعلن من وزارة التربية الوطنية.</p></div>
+      <div class="form-group" style="margin-top:20px;">
+        <label for="ex-stream">🎓 الشعبة:</label>
+        <select id="ex-stream" onchange="exLoadSchedule()">
+          <option value="sciences">العلوم التجريبية</option>
+          <option value="math">الرياضيات</option>
+          <option value="tech">تقني رياضي</option>
+          <option value="gestion">تسيير واقتصاد</option>
+          <option value="lettres">آداب وفلسفة</option>
+          <option value="langues">لغات أجنبية</option>
+        </select>
+      </div>
+      <div id="ex-schedule"></div>
+    </section>
+  </div>
+</div>
+
+<!-- ملفات PDF -->
+<div class="page" id="page-pdfs">
+  <div class="container">
+    <section class="content-section">
+      <h2>📁 مواضيع وحلول البكالوريا الجزائرية</h2>
+      <div class="info-box">
+        <h4>📌 المصدر</h4>
+        <p>الروابط المؤكدة تؤدي إلى <strong>موقع الدراسة الجزائري</strong> (eddirasa.com) — الأرشيف الأكثر شمولاً. الروابط الأخرى تستخدم بحث Google لضمان العمل.</p>
+      </div>
+
+      <!-- الأرشيف الشامل -->
+      <div style="margin:25px 0;">
+        <div class="resource-card" style="grid-column:1/-1; border-top-color:#4facfe;">
+          <span class="icon">🗂️</span>
+          <h3>الأرشيف الشامل — كل السنوات والمواد والشعب</h3>
+          <p>يشمل المحاسبة، الاقتصاد، القانون، الرياضيات، الفيزياء، الفلسفة وكل المواد من 2010 إلى 2026.</p>
+          <a href="https://eddirasa.com/ens-sec/3as/bac-solutions/" target="_blank" rel="noopener" class="btn btn-primary">📥 فتح الأرشيف الكامل</a>
+        </div>
+      </div>
+
+      <!-- حسب المادة -->
+      <h3 style="color:#1a5f7a; margin:30px 0 15px; font-size:1.3rem; padding-bottom:10px; border-bottom:2px solid #e0e7ef;">📚 حسب المادة</h3>
+      <div class="sections-grid">
+
+        <div class="resource-card">
+          <span class="icon">📖</span><h3>اللغة العربية</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://eddirasa.com/ens-sec/3as/bac-solutions/subject/arabic/" target="_blank" rel="noopener" class="btn btn-primary">📥 فتح القسم</a>
+        </div>
+        <div class="resource-card">
+          <span class="icon">📜</span><h3>التاريخ والجغرافيا</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://eddirasa.com/ens-sec/3as/bac-solutions/subject/history-geography/" target="_blank" rel="noopener" class="btn btn-primary">📥 فتح القسم</a>
+        </div>
+        <div class="resource-card">
+          <span class="icon">🇫🇷</span><h3>اللغة الفرنسية</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://eddirasa.com/ens-sec/3as/bac-solutions/subject/french/" target="_blank" rel="noopener" class="btn btn-primary">📥 فتح القسم</a>
+        </div>
+        <div class="resource-card">
+          <span class="icon">🧬</span><h3>علوم الطبيعة والحياة</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://eddirasa.com/ens-sec/3as/bac-solutions/subject/sciences/" target="_blank" rel="noopener" class="btn btn-primary">📥 فتح القسم</a>
+        </div>
+
+        <div class="resource-card">
+          <span class="icon">📐</span><h3>الرياضيات</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://www.google.com/search?q=%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D9%88%D8%AD%D9%84%D9%88%D9%84+%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+eddirasa" target="_blank" rel="noopener" class="btn btn-primary">📥 بحث Google</a>
+        </div>
+        <div class="resource-card">
+          <span class="icon">⚛️</span><h3>الفيزياء</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://www.google.com/search?q=%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D9%88%D8%AD%D9%84%D9%88%D9%84+%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+%D8%A7%D9%84%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+eddirasa" target="_blank" rel="noopener" class="btn btn-primary">📥 بحث Google</a>
+        </div>
+        <div class="resource-card">
+          <span class="icon">🤔</span><h3>الفلسفة</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://www.google.com/search?q=%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D9%88%D8%AD%D9%84%D9%88%D9%84+%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+%D8%A7%D9%84%D9%81%D9%84%D8%B3%D9%81%D8%A9+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+eddirasa" target="_blank" rel="noopener" class="btn btn-primary">📥 بحث Google</a>
+        </div>
+        <div class="resource-card">
+          <span class="icon">🇬🇧</span><h3>اللغة الإنجليزية</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://www.google.com/search?q=%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D9%88%D8%AD%D9%84%D9%88%D9%84+%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+eddirasa" target="_blank" rel="noopener" class="btn btn-primary">📥 بحث Google</a>
+        </div>
+        <div class="resource-card">
+          <span class="icon">🕌</span><h3>التربية الإسلامية</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://www.google.com/search?q=%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D9%88%D8%AD%D9%84%D9%88%D9%84+%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+eddirasa" target="_blank" rel="noopener" class="btn btn-primary">📥 بحث Google</a>
+        </div>
+        <div class="resource-card">
+          <span class="icon">⚙️</span><h3>التكنولوجيا</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://www.google.com/search?q=%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D9%88%D8%AD%D9%84%D9%88%D9%84+%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+eddirasa" target="_blank" rel="noopener" class="btn btn-primary">📥 بحث Google</a>
+        </div>
+        <div class="resource-card">
+          <span class="icon">💰</span><h3>المحاسبة والاقتصاد</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://www.google.com/search?q=%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D9%88%D8%AD%D9%84%D9%88%D9%84+%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9+%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+eddirasa" target="_blank" rel="noopener" class="btn btn-primary">📥 بحث Google</a>
+        </div>
+        <div class="resource-card">
+          <span class="icon">⚖️</span><h3>القانون</h3>
+          <p>مواضيع وحلول جميع السنوات</p>
+          <a href="https://www.google.com/search?q=%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D9%88%D8%AD%D9%84%D9%88%D9%84+%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+eddirasa" target="_blank" rel="noopener" class="btn btn-primary">📥 بحث Google</a>
+        </div>
+
+      </div>
+
+      <!-- حسب السنة -->
+      <h3 style="color:#1a5f7a; margin:30px 0 15px; font-size:1.3rem; padding-bottom:10px; border-bottom:2px solid #e0e7ef;">📅 حسب السنة</h3>
+      <div class="resource-years">
+        <a class="recent" href="https://eddirasa.com/?p=234792" target="_blank" rel="noopener">2026</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2025+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2025</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2024+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2024</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2023+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2023</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2022+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2022</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2021+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2021</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2020+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2020</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2019+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2019</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2018+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2018</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2017+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2017</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2016+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2016</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2015+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2015</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2014+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2014</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2013+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2013</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2012+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2012</a>
+        <a href="https://www.google.com/search?q=%D8%A8%D9%83%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D8%A7+2011+%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1+%D9%85%D9%88%D8%A7%D8%B6%D9%8A%D8%B9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D9%88%D9%84" target="_blank" rel="noopener">2011</a>
+        <a href="https://eddirasa.com/bac-2010/" target="_blank" rel="noopener">2010</a>
+      </div>
+
+      <!-- روابط إضافية -->
+      <div class="info-box" style="margin-top:20px;">
+        <h4>🔗 روابط إضافية مؤكدة</h4>
+        <div class="resource-chips">
+          <a href="https://eddirasa.com/" target="_blank" rel="noopener">موقع الدراسة الجزائري</a>
+          <a href="https://www.dzexams.com/ar/bac" target="_blank" rel="noopener">DzExams</a>
+          <a href="https://www.ency-education.com/" target="_blank" rel="noopener">Ency-Education</a>
+          <a href="https://www.education.gov.dz/" target="_blank" rel="noopener">وزارة التربية</a>
+        </div>
+      </div>
+
+    </section>
+  </div>
+</div>
+
+<!-- نصائح -->
+<div class="page" id="page-tips">
+  <div class="container">
+    <section class="content-section">
+      <h2>💡 نصائح للمراجعة</h2>
+      <div class="tips-grid">
+        <div class="tip-card"><span class="emoji">📅</span><h4>نظّم وقتك</h4><p>ضع جدولاً يومياً ثابتاً.</p></div>
+        <div class="tip-card"><span class="emoji">🎯</span><h4>ابدأ بالأهم</h4><p>ركّز على المواد ذات المعامل العالي.</p></div>
+        <div class="tip-card"><span class="emoji">📝</span><h4>حل مواضيع</h4><p>حل مواضيع البكالوريا السابقة.</p></div>
+        <div class="tip-card"><span class="emoji">🧠</span><h4>راجع بانتظام</h4><p>المراجعة المنتظمة أفضل.</p></div>
+        <div class="tip-card"><span class="emoji">☕</span><h4>راحات قصيرة</h4><p>بعد كل 50 دقيقة، 10 دقائق راحة.</p></div>
+        <div class="tip-card"><span class="emoji">😴</span><h4>نم كفايتك</h4><p>7-8 ساعات نوم يومياً.</p></div>
+        <div class="tip-card"><span class="emoji">🥗</span><h4>اهتم بصحتك</h4><p>تغذية جيدة + رياضة خفيفة.</p></div>
+        <div class="tip-card"><span class="emoji">🚫</span><h4>ابتعد عن المشتتات</h4><p>أغلق الهاتف أثناء المراجعة.</p></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ملاحظاتي -->
+<div class="page" id="page-notes">
+  <div class="container">
+    <section class="content-section">
+      <h2>📝 ملاحظاتي</h2>
+      <div class="calculator-box">
+        <p class="notes-hint">✍️ كل شيء يُحفظ تلقائيًا في متصفحك.</p>
+        <textarea id="notes-area" class="notes-area" placeholder="اكتب ملاحظاتك هنا..."></textarea>
+        <div class="notes-footer">
+          <span id="notes-count">0 حرف</span>
+          <span id="notes-status">💾 يُحفظ تلقائيًا</span>
+          <button class="btn btn-outline" onclick="notesClear()">🗑️ مسح</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- الحاسبة العلمية -->
+<div class="page" id="page-scicalc">
+  <div class="container">
+    <section class="content-section">
+      <h2>🔬 حاسبة علمية</h2>
+      <div class="sci-calc">
+        <button class="sci-btn op" id="sci-mode" onclick="sciMode()" style="width:100%; margin-bottom:8px;">DEG (درجات)</button>
+        <div class="sci-display" id="sci-display">0</div>
+        <div class="sci-buttons">
+          <button class="sci-btn fn" onclick="sciFn('sin')">sin</button>
+          <button class="sci-btn fn" onclick="sciFn('cos')">cos</button>
+          <button class="sci-btn fn" onclick="sciFn('tan')">tan</button>
+          <button class="sci-btn fn" onclick="sciFn('log')">log</button>
+          <button class="sci-btn clr" onclick="sciClear()">C</button>
+          <button class="sci-btn" onclick="sciVal('7')">7</button>
+          <button class="sci-btn" onclick="sciVal('8')">8</button>
+          <button class="sci-btn" onclick="sciVal('9')">9</button>
+          <button class="sci-btn op" onclick="sciOp('÷')">÷</button>
+          <button class="sci-btn clr" onclick="sciBack()">⌫</button>
+          <button class="sci-btn" onclick="sciVal('4')">4</button>
+          <button class="sci-btn" onclick="sciVal('5')">5</button>
+          <button class="sci-btn" onclick="sciVal('6')">6</button>
+          <button class="sci-btn op" onclick="sciOp('×')">×</button>
+          <button class="sci-btn fn" onclick="sciFn('√')">√</button>
+          <button class="sci-btn" onclick="sciVal('1')">1</button>
+          <button class="sci-btn" onclick="sciVal('2')">2</button>
+          <button class="sci-btn" onclick="sciVal('3')">3</button>
+          <button class="sci-btn op" onclick="sciOp('-')">−</button>
+          <button class="sci-btn fn" onclick="sciFn('π')">π</button>
+          <button class="sci-btn" onclick="sciVal('0')">0</button>
+          <button class="sci-btn" onclick="sciVal('.')">.</button>
+          <button class="sci-btn op" onclick="sciOp('+')">+</button>
+          <button class="sci-btn op" onclick="sciOp('^')">^</button>
+          <button class="sci-btn op" onclick="sciParen('(')">(</button>
+          <button class="sci-btn op" onclick="sciParen(')')">)</button>
+          <button class="sci-btn eq" style="grid-column:span 4;" onclick="sciEval()">=</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- البيانات -->
+<div class="page" id="page-data">
+  <div class="container">
+    <section class="content-section">
+      <h2>💾 تصدير واستيراد البيانات</h2>
+      <div class="data-actions">
+        <div class="data-card">
+          <span style="font-size:3rem;">📤</span>
+          <h4>تصدير</h4>
+          <p>احفظ بياناتك في ملف JSON</p>
+          <button class="btn btn-primary" onclick="dataExport()">⬇️ تحميل</button>
+        </div>
+        <div class="data-card">
+          <span style="font-size:3rem;">📥</span>
+          <h4>استيراد</h4>
+          <p>استعد بياناتك من ملف</p>
+          <input type="file" id="data-file" class="file-input" accept=".json" onchange="dataImport(event)">
+          <button class="btn btn-outline" onclick="document.getElementById('data-file').click()">⬆️ اختر ملف</button>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:25px;">
+        <button class="btn btn-outline" style="border-color:#e74c3c; color:#e74c3c;" onclick="dataClearAll()">🗑️ مسح كل البيانات</button>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- اختبار -->
+<div class="page" id="page-quiz">
+  <div class="container">
+    <section class="content-section">
+      <h2>❓ اختبر نفسك</h2>
+      <div id="quiz-box" style="margin-top:20px;"></div>
+      <div style="text-align:center; margin-top:20px;">
+        <button class="btn btn-primary" onclick="quizNew()">🔄 اختبار جديد</button>
+      </div>
+      <div id="quiz-result"></div>
+    </section>
+  </div>
+</div>
+
+<!-- دليل الشعب -->
+<div class="page" id="page-guide">
+  <div class="container">
+    <section class="content-section">
+      <h2>📖 دليل الشعب</h2>
+      <table class="exam-table guide-table" id="guide-table"></table>
+    </section>
+  </div>
+</div>
+
+<!-- المختبر -->
+<div class="page" id="page-lab">
+  <div class="container">
+    <section class="content-section">
+      <h2>🛠️ المختبر — 7 أدوات في مكان واحد</h2>
+      <div class="lab-tabs">
+        <button class="lab-tab active" onclick="labSwitchTab('flashcards', this)">🃏 بطاقات</button>
+        <button class="lab-tab" onclick="labSwitchTab('exambank', this)">📝 امتحانات</button>
+        <button class="lab-tab" onclick="labSwitchTab('learningtest', this)">🧠 نمط التعلم</button>
+        <button class="lab-tab" onclick="labSwitchTab('chemcalc', this)">🧪 كيمياء</button>
+        <button class="lab-tab" onclick="labSwitchTab('glossary', this)">📖 قاموس</button>
+        <button class="lab-tab" onclick="labSwitchTab('schedule', this)">📅 جدول الحصص</button>
+        <button class="lab-tab" onclick="labSwitchTab('mindmap', this)">🗺️ خريطة ذهنية</button>
+      </div>
+
+      <div class="lab-pane active" id="lab-flashcards">
+        <div class="info-box"><h4>🃏 بطاقات المراجعة</h4><p>أضف بطاقة (سؤال + جواب)، اضغط عليها لقلبها.</p></div>
+        <div class="form-group">
+          <input type="text" id="fc-q" placeholder="السؤال (مثال: ما هو مشتق x²؟)" class="cc-input">
+          <input type="text" id="fc-a" placeholder="الجواب (مثال: 2x)" class="cc-input">
+          <button class="btn btn-primary" onclick="fcAdd()">➕ إضافة بطاقة</button>
+        </div>
+        <div id="fc-list" style="margin-top:20px;"></div>
+      </div>
+
+      <div class="lab-pane" id="lab-exambank">
+        <div class="info-box"><h4>📝 بنك الامتحانات</h4><p>اختر مادة → 5 أسئلة عشوائية → نتيجة فورية.</p></div>
+        <div class="form-group">
+          <select id="eb-subject" class="cc-input" onchange="ebStart()">
+            <option value="">-- اختر مادة --</option>
+            <option value="math">📐 الرياضيات</option>
+            <option value="physics">⚛️ الفيزياء</option>
+            <option value="sciences">🧬 علوم الطبيعة</option>
+            <option value="arabic">📖 العربية</option>
+            <option value="philosophy">🤔 الفلسفة</option>
+            <option value="history">📜 التاريخ والجغرافيا</option>
+            <option value="english">🇬🇧 الإنجليزية</option>
+          </select>
+        </div>
+        <div id="eb-box"></div>
+      </div>
+
+      <div class="lab-pane" id="lab-learningtest">
+        <div class="info-box"><h4>🧠 اختبار نمط التعلم</h4><p>8 أسئلة → نكتشف إن كنت بصريًا / سمعيًا / حركيًا.</p></div>
+        <div id="lt-questions"></div>
+        <div style="text-align:center; margin-top:15px;">
+          <button class="btn btn-primary" id="lt-submit" onclick="ltSubmit()">🎯 اكتشف نمطي</button>
+        </div>
+        <div id="lt-result"></div>
+      </div>
+
+      <div class="lab-pane" id="lab-chemcalc">
+        <div class="info-box"><h4>🧪 حاسبة الكتلة المولية</h4><p>اكتب الصيغة (مثل H2O، CO2، H2SO4) → الكتلة المولية.</p></div>
+        <input type="text" id="cc-formula" class="cc-input" placeholder="مثال: H2SO4 أو CO2 أو NaCl" oninput="ccCompute()">
+        <div id="cc-result"></div>
+      </div>
+
+      <div class="lab-pane" id="lab-glossary">
+        <div class="info-box"><h4>📖 قاموس المصطلحات</h4><p>ابحث في مصطلحات الفلسفة، العلوم، الرياضيات.</p></div>
+        <input type="text" id="gl-search" class="cc-input" placeholder="ابحث عن مصطلح..." oninput="glRender()">
+        <div id="gl-list"></div>
+      </div>
+
+      <div class="lab-pane" id="lab-schedule">
+        <div class="info-box"><h4>📅 جدول الحصص الأسبوعي</h4><p>اضغط على أي خلية لإضافة/تعديل حصة.</p></div>
+        <div style="overflow-x:auto;">
+          <table class="sch-table" id="sch-table"></table>
+        </div>
+      </div>
+
+      <div class="lab-pane" id="lab-mindmap">
+        <div class="info-box"><h4>🗺️ الخريطة الذهنية</h4><p>اختر مادة → تشاهد خريطة الفصول والدروس.</p></div>
+        <select id="mm-subject" class="cc-input" onchange="mmRender()" style="max-width:300px;">
+          <option value="math">📐 الرياضيات</option>
+          <option value="physics">⚛️ الفيزياء</option>
+          <option value="sciences">🧬 علوم الطبيعة</option>
+          <option value="arabic">📖 العربية</option>
+          <option value="philosophy">🤔 الفلسفة</option>
+        </select>
+        <div class="mindmap-box" id="mm-box"></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- الملف الشخصي -->
+<div class="page" id="page-profile">
+  <div class="container">
+    <section class="content-section">
+      <h2>👤 ملفي الشخصي</h2>
+      <div class="profile-card">
+        <div class="profile-avatar" id="prof-avatar" onclick="profEditAvatar()">🎓</div>
+        <div class="profile-name" id="prof-name" onclick="profEditName()">اضغط لتعديل الاسم</div>
+        <div class="profile-stream" id="prof-stream">اضغط لتحديد شعبتك</div>
+        <div class="profile-actions">
+          <button class="btn btn-primary" onclick="shareProgress()">📤 شارك تقدمي</button>
+          <button class="btn btn-outline" onclick="profReset()">🔄 إعادة تعيين</button>
+        </div>
+        <div class="profile-stats" id="prof-stats"></div>
+      </div>
+
+      <div class="content-section" style="margin-top:30px; padding:25px;">
+        <h3 style="color:#1a5f7a; margin-bottom:15px;">📊 آخر 7 أيام — جلسات بومودورو</h3>
+        <div class="chart-bars" id="chart-pomo"></div>
+        <h3 style="color:#1a5f7a; margin-bottom:15px; margin-top:25px;">🏆 تطور النقاط</h3>
+        <div class="chart-bars" id="chart-points"></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<footer>
+  © جميع الحقوق محفوظة، تصميم وتطوير: <strong>فضيل بلال</strong>
+</footer>
+
+<!-- بحث -->
+<div class="search-modal" id="search-modal" onclick="if(event.target===this) closeSearch()">
+  <div class="search-box">
+    <input type="text" id="search-input" placeholder="ابحث في كل شيء... (ملاحظات، مهام، أدوات)" oninput="doSearch()" onkeydown="if(event.key==='Escape') closeSearch()">
+    <div class="search-results" id="search-results"></div>
+  </div>
+</div>
+
+<!-- المساعد الذكي -->
+<button class="ai-fab" id="ai-fab" onclick="aiToggle()" title="المساعد الذكي">🤖</button>
+<div class="ai-chat" id="ai-chat">
+  <div class="ai-header">
+    <div class="ai-header-info">
+      <div class="ai-avatar">🤖</div>
+      <div>
+        <div class="ai-title">المساعد الذكي</div>
+        <div class="ai-status">متصل الآن</div>
+      </div>
+    </div>
+    <button class="ai-close" onclick="aiToggle()" title="إغلاق">✕</button>
+  </div>
+  <div class="ai-messages" id="ai-messages"></div>
+  <div class="ai-quick" id="ai-quick"></div>
+  <div class="ai-input-bar">
+    <input type="text" id="ai-input" placeholder="اكتب سؤالك..." onkeypress="if(event.key==='Enter') aiSend()">
+    <button onclick="aiSend()" id="ai-send" title="إرسال">➤</button>
+  </div>
+</div>
+
+<!-- ===== السكريبت الأساسي ===== -->
+<script>
+const EXAM_DATE = new Date(2027, 5, 13, 8, 30, 0).getTime();
+const EXAM_END = new Date(2027, 5, 17, 18, 0, 0).getTime();
+const examDate = new Date(EXAM_DATE);
+const START_DATE = new Date(2026, 8, 1, 0, 0, 0).getTime();
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function readList(key) { try { const v = JSON.parse(localStorage.getItem(key) || '[]'); return Array.isArray(v) ? v.filter(x => x && typeof x === 'object') : []; } catch(e) { return []; } }
+function num(v) { v = Number(v); return Number.isFinite(v) ? v : 0; }
+function pad2(n) { return n < 10 ? '0' + n : n; }
+function applyTheme(d) {
+  const b = document.getElementById('theme-toggle');
+  if (d) { document.body.classList.add('dark-mode'); if (b) b.textContent = '☀️'; }
+  else { document.body.classList.remove('dark-mode'); if (b) b.textContent = '🌙'; }
+}
+function toggleTheme() {
+  const d = !document.body.classList.contains('dark-mode');
+  applyTheme(d);
+  try { localStorage.setItem('bac_theme', d ? 'dark' : 'light'); } catch(e) {}
+}
+(function() { try { if (localStorage.getItem('bac_theme') === 'dark') applyTheme(true); } catch(e) {} })();
+
+// Safe page hooks
+var _pageHooks = {};
+function onPageShow(id, fn) {
+  if (!_pageHooks[id]) _pageHooks[id] = [];
+  _pageHooks[id].push(fn);
+}
+function showPage(id, el) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  const pg = document.getElementById('page-' + id);
+  if (pg) pg.classList.add('active');
+  document.querySelectorAll('nav a.nav-link').forEach(a => a.classList.remove('active'));
+  if (el) el.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  // run hooks safely
+  if (_pageHooks[id]) {
+    _pageHooks[id].forEach(fn => { try { fn(); } catch(e) { console.warn(e); } });
+  }
+}
+
+function updateCountdown() {
+  const diff = EXAM_DATE - Date.now();
+  const sv = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v; };
+  if (diff <= 0) { sv('cd-days','0'); sv('cd-hours','00'); sv('cd-minutes','00'); sv('cd-seconds','00'); sv('cd-message', Date.now() > EXAM_END ? '🎓 انتهت الامتحانات' : '✅ بدأت الامتحانات!'); sv('cd-percent','0%'); const f=document.getElementById('cd-progress'); if(f) f.style.width='0%'; return; }
+  const td = Math.floor(diff/86400000);
+  sv('cd-days', td);
+  sv('cd-hours', pad2(Math.floor((diff%86400000)/3600000)));
+  sv('cd-minutes', pad2(Math.floor((diff%3600000)/60000)));
+  sv('cd-seconds', pad2(Math.floor((diff%60000)/1000)));
+  const w = Math.floor(td/7), rd = td%7;
+  let msg = '💪 ';
+  if (w > 0) msg += w + ' أسبوع ';
+  if (rd > 0) msg += rd + ' يوم ';
+  if (w===0 && rd===0) msg += 'أقل من يوم ';
+  msg += '— اجتهد!';
+  sv('cd-message', msg);
+  const total = EXAM_DATE - START_DATE;
+  const pct = total > 0 ? Math.max(0, Math.min(100, (diff/total)*100)) : 0;
+  sv('cd-percent', Math.round(pct) + '%');
+  const f = document.getElementById('cd-progress');
+  if (f) f.style.width = pct.toFixed(2) + '%';
+}
+setInterval(updateCountdown, 1000);
+updateCountdown();
+(function() {
+  const el = document.getElementById('cd-date');
+  if (el) { try { el.textContent = examDate.toLocaleDateString('ar-DZ', {year:'numeric',month:'long',day:'numeric'}); } catch(e) { el.textContent = examDate.getFullYear() + '/' + pad2(examDate.getMonth()+1) + '/' + pad2(examDate.getDate()); } }
+  const s = document.getElementById('cd-start-date'), e = document.getElementById('cd-end-date');
+  const sd = new Date(START_DATE);
+  try {
+    if (s) s.textContent = '📚 ' + sd.toLocaleDateString('ar-DZ', {month:'short',year:'numeric'});
+    if (e) e.textContent = '🎯 ' + examDate.toLocaleDateString('ar-DZ', {month:'short',year:'numeric'});
+  } catch(er) { if (s) s.textContent = '📚 ' + sd.getFullYear(); if (e) e.textContent = '🎯 ' + examDate.getFullYear(); }
+})();
+function openPlanner() { showPage('planner', document.querySelector('nav a[onclick*="planner"]')); }
+function openPlannerWithStream(s) { openPlanner(); const sel = document.getElementById('pl-stream'); if (sel) { sel.value = s; plLoadSubjects(); } }
+</script>
+
+<!-- البيانات المشتركة -->
+<script>
+const PL_COEFS = {
+  sciences: { 'علوم الطبيعة': 6, 'الفيزياء': 5, 'الرياضيات': 5, 'العربية': 3, 'الفرنسية': 2, 'الإنجليزية': 2, 'الإسلامية': 2, 'التاريخ والجغرافيا': 2, 'الفلسفة': 2 },
+  math: { 'الرياضيات': 7, 'الفيزياء': 6, 'علوم الطبيعة': 2, 'العربية': 3, 'الفرنسية': 2, 'الإنجليزية': 2, 'الإسلامية': 2, 'التاريخ والجغرافيا': 2, 'الفلسفة': 2 },
+  tech: { 'التكنولوجيا': 7, 'الرياضيات': 6, 'الفيزياء': 6, 'العربية': 3, 'الفرنسية': 2, 'الإنجليزية': 2, 'الإسلامية': 2, 'التاريخ والجغرافيا': 2, 'الفلسفة': 2 },
+  gestion: { 'المحاسبة': 6, 'الاقتصاد': 5, 'الرياضيات': 5, 'التاريخ والجغرافيا': 4, 'العربية': 3, 'القانون': 2, 'الفرنسية': 2, 'الإنجليزية': 2, 'الإسلامية': 2, 'الفلسفة': 2 },
+  lettres: { 'العربية': 6, 'الفلسفة': 6, 'التاريخ والجغرافيا': 4, 'الفرنسية': 3, 'الإنجليزية': 3, 'الإسلامية': 2, 'الرياضيات': 2 },
+  langues: { 'العربية': 5, 'الفرنسية': 5, 'الإنجليزية': 5, 'اللغة الثالثة': 4, 'التاريخ والجغرافيا': 2, 'الفلسفة': 2, 'الرياضيات': 2, 'الإسلامية': 2 }
+};
+const SPECIAL_SUBJECTS = { 'التربية البدنية': 1, 'اللغة الأمازيغية': 2 };
+const PL_DAYS = ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+
+function plLoadSubjects() {
+  const s = document.getElementById('pl-stream').value, b = document.getElementById('pl-subjects'), btn = document.getElementById('pl-btn');
+  document.getElementById('pl-result').innerHTML = '';
+  if (!s) { b.innerHTML = ''; btn.style.display = 'none'; return; }
+  let h = '<p style="margin:15px 0 10px; color:#1a5f7a; font-weight:600;">اختر المواد الضعيفة:</p><div class="grades-grid">';
+  Object.entries(PL_COEFS[s]).forEach(function(e, i) {
+    h += '<label class="grade-input" style="cursor:pointer;"><input type="checkbox" id="pl-weak-' + i + '" data-name="' + e[0] + '" style="width:auto; margin-left:8px;"> ' + e[0] + ' <span class="coef">معامل ' + e[1] + '</span></label>';
+  });
+  h += '</div>'; b.innerHTML = h; btn.style.display = 'inline-block';
+}
+function plWeights(s) {
+  const w = new Set();
+  document.querySelectorAll('#pl-subjects input:checked').forEach(i => w.add(i.dataset.name));
+  return Object.entries(PL_COEFS[s]).map(e => ({ name: e[0], coef: e[1], weak: w.has(e[0]), weight: e[1] * (w.has(e[0]) ? 1.5 : 1) }));
+}
+function plDayPlan(items, h) {
+  const list = items.slice().sort((a, b) => b.weight - a.weight);
+  const t = list.reduce((s, x) => s + x.weight, 0);
+  const spare = h * 4 - list.length * 2;
+  const raw = list.map(x => spare * x.weight / t);
+  const units = raw.map(r => 2 + Math.floor(r));
+  let left = h * 4 - units.reduce((a, b) => a + b, 0);
+  raw.map((r, i) => [r % 1, i]).sort((a, b) => b[0] - a[0]).forEach(e => { if (left > 0) { units[e[1]]++; left--; } });
+  return list.map((x, i) => ({ name: x.name, weak: x.weak, minutes: units[i] * 15 }));
+}
+function plGenerate() {
+  const s = document.getElementById('pl-stream').value, h = +document.getElementById('pl-hours').value;
+  if (!s) return;
+  const items = plWeights(s);
+  const dl = Math.max(0, Math.ceil((EXAM_DATE - Date.now()) / 86400000));
+  const wk = Math.floor(dl / 7);
+  const pool = [];
+  items.forEach(x => { for (let k = 0; k < Math.round(x.weight); k++) pool.push(x); });
+  const week = PL_DAYS.map((day, d) => {
+    const p = [];
+    for (let k = 0; p.length < Math.min(4, items.length) && k < pool.length * 2; k++) {
+      const c = pool[(d*5 + k*3) % pool.length];
+      if (p.indexOf(c) === -1) p.push(c);
+    }
+    return { day, plan: plDayPlan(p, h) };
+  });
+  let html = '<div class="info-box"><h4>📌 باقي ' + dl + ' يوم (حوالي ' + wk + ' أسبوع)</h4><p>جدول أسبوعي نموذجي.</p></div>';
+  html += '<table class="exam-table" style="margin-top:20px;"><thead><tr><th>اليوم</th><th>المواد ومدة المراجعة</th></tr></thead><tbody>';
+  week.forEach(w => {
+    html += '<tr><td><strong>' + w.day + '</strong></td><td>' + w.plan.map(p => p.name + (p.weak ? ' ⭐' : '') + ' (' + p.minutes + ' د)').join(' • ') + '</td></tr>';
+  });
+  html += '</tbody></table>';
+  html += '<div style="text-align:center; margin-top:15px;"><button class="btn btn-outline" onclick="window.print()">🖨️ طباعة</button></div>';
+  document.getElementById('pl-result').innerHTML = html;
+  try { localStorage.setItem('bac_planner', JSON.stringify({ stream: s, hours: h, weak: items.filter(x => x.weak).map(x => x.name) })); } catch(e) {}
+}
+function plRestore() {
+  try {
+    const sv = JSON.parse(localStorage.getItem('bac_planner') || 'null');
+    if (!sv) return;
+    document.getElementById('pl-stream').value = sv.stream;
+    document.getElementById('pl-hours').value = sv.hours;
+    plLoadSubjects();
+    document.querySelectorAll('#pl-subjects input').forEach(i => { if (sv.weak.indexOf(i.dataset.name) !== -1) i.checked = true; });
+  } catch(e) {}
+}
+plRestore();
+
+const EXAM_SCHEDULE = {
+  sciences: [
+    { date: 'الأحد 13 جوان 2027', morning: 'اللغة العربية (3:30)', evening: 'التربية الإسلامية (2:00)' },
+    { date: 'الاثنين 14 جوان 2027', morning: 'الرياضيات (3:30)', evening: '—' },
+    { date: 'الثلاثاء 15 جوان 2027', morning: 'العلوم الفيزيائية (3:00)', evening: 'علوم الطبيعة (3:00)' },
+    { date: 'الأربعاء 16 جوان 2027', morning: 'الفرنسية (2:30)', evening: 'الإنجليزية (2:30)' },
+    { date: 'الخميس 17 جوان 2027', morning: 'التاريخ والجغرافيا (2:30)', evening: 'الفلسفة (2:00)' }
+  ],
+  math: [
+    { date: 'الأحد 13 جوان 2027', morning: 'اللغة العربية (3:30)', evening: 'التربية الإسلامية (2:00)' },
+    { date: 'الاثنين 14 جوان 2027', morning: 'الرياضيات (4:30)', evening: 'علوم الطبيعة (2:30) — تقديري' },
+    { date: 'الثلاثاء 15 جوان 2027', morning: 'العلوم الفيزيائية (4:00)', evening: '—' },
+    { date: 'الأربعاء 16 جوان 2027', morning: 'الفرنسية (2:30)', evening: 'الإنجليزية (2:30)' },
+    { date: 'الخميس 17 جوان 2027', morning: 'التاريخ والجغرافيا (2:00)', evening: 'الفلسفة (2:00)' }
+  ],
+  tech: [
+    { date: 'الأحد 13 جوان 2027', morning: 'اللغة العربية (3:30)', evening: 'التربية الإسلامية (2:00)' },
+    { date: 'الاثنين 14 جوان 2027', morning: 'الرياضيات (4:00)', evening: '—' },
+    { date: 'الثلاثاء 15 جوان 2027', morning: 'التكنولوجيا (4:30)', evening: 'العلوم الفيزيائية (3:00)' },
+    { date: 'الأربعاء 16 جوان 2027', morning: 'الفرنسية (2:30)', evening: 'الإنجليزية (2:30)' },
+    { date: 'الخميس 17 جوان 2027', morning: 'التاريخ والجغرافيا (2:00)', evening: 'الفلسفة (2:00)' }
+  ],
+  gestion: [
+    { date: 'الأحد 13 جوان 2027', morning: 'اللغة العربية (3:30)', evening: 'التربية الإسلامية (2:00)' },
+    { date: 'الاثنين 14 جوان 2027', morning: 'الرياضيات (3:30)', evening: 'الفلسفة (2:00) — تقديري' },
+    { date: 'الثلاثاء 15 جوان 2027', morning: 'المحاسبة (4:00)', evening: 'الاقتصاد (3:00)' },
+    { date: 'الأربعاء 16 جوان 2027', morning: 'التاريخ والجغرافيا (3:00)', evening: 'القانون (2:00)' },
+    { date: 'الخميس 17 جوان 2027', morning: 'الفرنسية (2:30)', evening: 'الإنجليزية (2:30)' }
+  ],
+  lettres: [
+    { date: 'الأحد 13 جوان 2027', morning: 'اللغة العربية (4:30)', evening: 'التربية الإسلامية (2:00)' },
+    { date: 'الاثنين 14 جوان 2027', morning: 'الفلسفة (4:00)', evening: '—' },
+    { date: 'الثلاثاء 15 جوان 2027', morning: 'التاريخ والجغرافيا (4:00)', evening: '—' },
+    { date: 'الأربعاء 16 جوان 2027', morning: 'الفرنسية (3:00)', evening: 'الإنجليزية (3:00)' },
+    { date: 'الخميس 17 جوان 2027', morning: 'الرياضيات (2:00)', evening: '—' }
+  ],
+  langues: [
+    { date: 'الأحد 13 جوان 2027', morning: 'اللغة العربية (4:00)', evening: 'التربية الإسلامية (2:00)' },
+    { date: 'الاثنين 14 جوان 2027', morning: 'الفرنسية (4:00)', evening: '—' },
+    { date: 'الثلاثاء 15 جوان 2027', morning: 'الإنجليزية (4:00)', evening: '—' },
+    { date: 'الأربعاء 16 جوان 2027', morning: 'اللغة الثالثة (4:00)', evening: 'الفلسفة (2:00)' },
+    { date: 'الخميس 17 جوان 2027', morning: 'التاريخ والجغرافيا (2:00)', evening: 'الرياضيات (2:00)' }
+  ]
+};
+function exLoadSchedule() {
+  const s = document.getElementById('ex-stream').value, b = document.getElementById('ex-schedule');
+  const l = EXAM_SCHEDULE[s] || [];
+  let h = '<table class="exam-table" style="margin-top:15px;"><thead><tr><th>التاريخ</th><th>صباحاً (8:30)</th><th>مساءً (14:30)</th></tr></thead><tbody>';
+  l.forEach(r => { h += '<tr><td><strong>' + r.date + '</strong></td><td>' + r.morning + '</td><td>' + r.evening + '</td></tr>'; });
+  h += '</tbody></table>';
+  b.innerHTML = h;
+}
+exLoadSchedule();
+</script>
+
+<!-- النقاط والشارات -->
+<script>
+const BADGES = [
+  { id: 'first_pomo', icon: '🥇', name: 'أول بومودورو', need: p => p.sessions >= 1 },
+  { id: 'pomo_10', icon: '🏅', name: '10 جلسات', need: p => p.sessions >= 10 },
+  { id: 'pomo_50', icon: '🎖️', name: '50 جلسة', need: p => p.sessions >= 50 },
+  { id: 'first_todo', icon: '✅', name: 'أول مهمة', need: p => p.todos >= 1 },
+  { id: 'todo_10', icon: '📋', name: '10 مهام', need: p => p.todos >= 10 },
+  { id: 'first_goal', icon: '🎯', name: 'أول هدف', need: p => p.goals >= 1 },
+  { id: 'streak_3', icon: '🔥', name: '3 أيام', need: p => p.streak >= 3 },
+  { id: 'streak_7', icon: '🔥', name: 'أسبوع', need: p => p.streak >= 7 },
+  { id: 'streak_30', icon: '👑', name: 'شهر', need: p => p.streak >= 30 },
+  { id: 'chapters_5', icon: '📖', name: '5 فصول', need: p => p.chapters >= 5 },
+  { id: 'chapters_20', icon: '📚', name: '20 فصل', need: p => p.chapters >= 20 },
+  { id: 'points_100', icon: '⭐', name: '100 نقطة', need: p => p.points >= 100 },
+  { id: 'points_500', icon: '🌟', name: '500 نقطة', need: p => p.points >= 500 },
+  { id: 'points_1000', icon: '💎', name: '1000 نقطة', need: p => p.points >= 1000 }
+];
+function pointsGet() { try { return JSON.parse(localStorage.getItem('bac_points') || '{"points":0,"sessions":0,"todos":0,"goals":0,"streak":0,"chapters":0}'); } catch(e) { return { points: 0, sessions: 0, todos: 0, goals: 0, streak: 0, chapters: 0 }; } }
+(function() {
+  const raw = pointsGet;
+  pointsGet = function() { const p = raw() || {}, out = {}; ['points','sessions','todos','goals','streak','chapters'].forEach(k => out[k] = num(p[k])); return out; };
+})();
+function pointsSave(p) { try { localStorage.setItem('bac_points', JSON.stringify(p)); } catch(e) {} }
+function pointsAdd(f, a) { const p = pointsGet(); p[f] = (p[f] || 0) + a; pointsSave(p); pointsRender(); }
+function pointsOnce(key, pts) {
+  const k = 'bac_once_' + key, day = new Date().toDateString();
+  try { if (localStorage.getItem(k) === day) return; localStorage.setItem(k, day); } catch(e) {}
+  pointsAdd('points', pts);
+}
+function pointsRender() {
+  const p = pointsGet();
+  const n = document.getElementById('pts-num'); if (n) n.textContent = p.points || 0;
+  const g = document.getElementById('badges-grid');
+  if (g) {
+    let h = '';
+    BADGES.forEach(b => {
+      const e = b.need(p);
+      h += '<div class="badge-item' + (e ? ' earned' : '') + '"><span class="icon">' + b.icon + '</span><div class="name">' + b.name + '</div></div>';
+    });
+    g.innerHTML = h;
+  }
+}
+function logActivity(type) {
+  const t = new Date().toDateString();
+  try {
+    const all = JSON.parse(localStorage.getItem('bac_activity') || '{}');
+    if (!all[t]) all[t] = {};
+    all[t][type] = true;
+    localStorage.setItem('bac_activity', JSON.stringify(all));
+  } catch(e) {}
+}
+// Daily points snapshot (for chart)
+(function() {
+  try {
+    const today = new Date().toDateString();
+    const ph = JSON.parse(localStorage.getItem('bac_points_history') || '{}');
+    const p = pointsGet();
+    ph[today] = p.points || 0;
+    localStorage.setItem('bac_points_history', JSON.stringify(ph));
+  } catch(e) {}
+})();
+</script>
+
+<!-- Streak + Quote -->
+<script>
+(function() {
+  try {
+  const t = new Date().toDateString();
+  let s = parseInt(localStorage.getItem('bac_streak') || '0');
+  const l = localStorage.getItem('bac_last_visit') || '';
+  if (l !== t) {
+    const y = new Date(Date.now() - 86400000).toDateString();
+    s = (l === y) ? s + 1 : 1;
+    localStorage.setItem('bac_streak', s);
+    localStorage.setItem('bac_last_visit', t);
+  }
+  const el = document.getElementById('streak-num');
+  if (el) el.textContent = s;
+  const p = pointsGet();
+  if (s > (p.streak || 0)) { p.streak = s; pointsSave(p); pointsRender(); }
+  } catch(e) {}
+})();
+const QUOTES = [
+  'النجاح ليس صدفة، بل نتيجة تعب ومثابرة.',
+  'كل يوم مراجعة = خطوة نحو الحلم.',
+  'لا تستسلم، فأنت أقرب مما تظن.',
+  'من جدّ وجد، ومن زرع حصد.',
+  'لا يوجد نجاح بدون تعب.',
+  'الاجتهاد مفتاح كل باب مغلق.',
+  'طموحك هو محرك نجاحك.',
+  'قليل من المراجعة يوميًا = كثير في النهاية.',
+  'الثقة بالنفس نصف النجاح.',
+  'من أراد القمة، سهر الليالي.',
+  'اجعل من تعبك قصة نجاح.',
+  'أنت قادر، فقط ثق بنفسك.',
+  'النجاح قريب، فقط استمر.',
+  'دراستك اليوم = مستقبلك غدًا.',
+  'الإرادة تصنع المعجزات.',
+  'اشحن طاقتك بالإيمان والعمل.',
+  'الأمل يفتح الأبواب المغلقة.',
+  'دقيقة صمت مع كتابك، خير من ساعة مع هاتفك.',
+  'غدًا ستفتخر بما تفعله اليوم.',
+  'قرارك بالتغيير اليوم يصنع نجاحك غدًا.'
+];
+(function() {
+  const d = Math.floor(Date.now() / 86400000);
+  const el = document.getElementById('quote-text');
+  if (el) el.textContent = QUOTES[d % QUOTES.length];
+})();
+</script>
+
+<!-- المهام -->
+<script>
+function todoGet() { return readList('bac_todos'); }
+function todoSave(l) { try { localStorage.setItem('bac_todos', JSON.stringify(l)); } catch(e) {} }
+function todoRender() {
+  const l = todoGet(), ul = document.getElementById('todo-list'), c = document.getElementById('todo-counter');
+  if (!ul) return;
+  if (!l.length) { ul.innerHTML = '<li class="todo-empty">📭 لا توجد مهام</li>'; if (c) c.textContent = ''; return; }
+  let h = '';
+  l.forEach((t, i) => {
+    h += '<li class="todo-item' + (t.done ? ' done' : '') + '"><input type="checkbox"' + (t.done ? ' checked' : '') + ' onchange="todoToggle(' + i + ')"><span class="todo-text">' + esc(t.text) + '</span><button class="todo-del" onclick="todoDel(' + i + ')">✖</button></li>';
+  });
+  ul.innerHTML = h;
+  const done = l.filter(t => t.done).length;
+  if (c) c.textContent = '✅ ' + done + ' / ' + l.length + ' مهمة منجزة';
+}
+function todoAdd() {
+  const i = document.getElementById('todo-input');
+  if (!i) return;
+  const t = i.value.trim();
+  if (!t) return;
+  const l = todoGet();
+  l.push({ text: t, done: false, at: Date.now() });
+  todoSave(l);
+  i.value = '';
+  todoRender();
+  logActivity('todo');
+}
+function todoToggle(i) {
+  const l = todoGet();
+  if (!l[i]) return;
+  l[i].done = !l[i].done;
+  const first = l[i].done && !l[i].awarded;
+  if (first) l[i].awarded = true;
+  todoSave(l);
+  if (first) { pointsAdd('todos', 1); pointsAdd('points', 5); }
+  todoRender();
+}
+function todoDel(i) { const l = todoGet(); l.splice(i, 1); todoSave(l); todoRender(); }
+todoRender();
+</script>
+
+<!-- الأهداف -->
+<script>
+function goalGet() { try { return JSON.parse(localStorage.getItem('bac_goals') || '{}'); } catch(e) { return {}; } }
+function goalSaveAll(o) { try { localStorage.setItem('bac_goals', JSON.stringify(o)); } catch(e) {} }
+function goalToday() { return new Date().toDateString(); }
+function goalRender() {
+  const all = goalGet(), today = goalToday(), cur = all[today];
+  const box = document.getElementById('goal-today');
+  if (box) {
+    if (cur && cur.text) {
+      box.innerHTML = '<h3>🎯 هدف اليوم</h3><div class="goal-text">' + esc(cur.text) + '</div><div class="goal-hours">' + esc(cur.hours) + ' ساعة</div>' + (cur.done ? '<p style="margin-top:10px;">✅ تم الإنجاز</p>' : '<button class="btn btn-outline" style="margin-top:15px; background:#fff; color:#1a5f7a; border-color:#fff;" onclick="goalMarkDone()">✅ أنجزت هدفي</button>');
+    } else {
+      box.innerHTML = '<h3>🎯 لم تحدد هدفًا</h3>';
+    }
+  }
+  const hb = document.getElementById('goal-history');
+  if (hb) {
+    const keys = Object.keys(all).filter(k => k !== today && all[k] && all[k].text).sort((a, b) => new Date(b) - new Date(a)).slice(0, 7);
+    if (keys.length) {
+      let h = '<h4>📅 سجل الأيام</h4>';
+      keys.forEach(k => {
+        const g = all[k];
+        const d = new Date(k);
+        let ds; try { ds = d.toLocaleDateString('ar-DZ', { weekday: 'short', day: 'numeric', month: 'short' }); } catch(e) { ds = k; }
+        h += '<div class="goal-history-item' + (g.done ? ' done' : '') + '"><span>' + ds + ' — ' + esc(g.text) + '</span><span>' + (g.done ? '✅' : '⏳') + '</span></div>';
+      });
+      hb.innerHTML = h;
+    } else hb.innerHTML = '';
+  }
+}
+function goalSave() {
+  const t = document.getElementById('goal-text').value.trim();
+  const h = parseInt(document.getElementById('goal-hours').value) || 0;
+  if (!t) { alert('اكتب هدف اليوم'); return; }
+  const all = goalGet();
+  all[goalToday()] = { text: t, hours: h, done: false, awarded: !!(all[goalToday()] || {}).awarded, at: Date.now() };
+  goalSaveAll(all);
+  goalRender();
+}
+function goalMarkDone() {
+  const all = goalGet(), t = goalToday();
+  if (all[t]) {
+    const first = !all[t].awarded;
+    all[t].done = true;
+    all[t].awarded = true;
+    goalSaveAll(all);
+    goalRender();
+    if (first) { pointsAdd('goals', 1); pointsAdd('points', 20); }
+    logActivity('goal');
+    alert('🎉 أحسنت! هدف اليوم تحقق.');
+  }
+}
+goalRender();
+</script>
+
+<!-- حاسبة المعدل -->
+<script>
+function calcLoadSubjects() {
+  const s = document.getElementById('calc-stream').value;
+  const b = document.getElementById('calc-subjects'), r = document.getElementById('calc-result');
+  if (!s) { b.innerHTML = ''; if (r) r.innerHTML = ''; return; }
+  let h = '';
+  Object.entries(PL_COEFS[s]).forEach(e => {
+    h += '<div class="grade-row"><label>' + e[0] + '</label><span class="coef-tag">معامل ' + e[1] + '</span><input type="number" class="calc-grade-input" data-coef="' + e[1] + '" data-name="' + e[0] + '" min="0" max="20" step="0.25" placeholder="0-20" oninput="calcCompute()"></div>';
+  });
+  h += '<div class="special-subjects-wrap"><p class="special-subjects-title">📌 مواد خاصة — علّم "معفى" إذا كنت غير معني بها:</p>';
+  Object.entries(SPECIAL_SUBJECTS).forEach(e => {
+    h += '<div class="grade-row special-row"><label>' + e[0] + '</label><span class="coef-tag">معامل ' + e[1] + '</span><input type="number" class="calc-grade-input" data-coef="' + e[1] + '" data-name="' + e[0] + '" min="0" max="20" step="0.25" placeholder="0-20" oninput="calcCompute()"><label class="exempt-check"><input type="checkbox" class="calc-exempt-input" data-name="' + e[0] + '" onchange="calcExemptToggle(this)"> معفى</label></div>';
+  });
+  h += '</div>';
+  b.innerHTML = h;
+  try {
+    const sv = JSON.parse(localStorage.getItem('bac_grades_' + s) || '{}');
+    const ex = JSON.parse(localStorage.getItem('bac_exempt_' + s) || '{}');
+    [sv, ex].forEach(o => { if (o['القبائلية'] !== undefined && o['اللغة الأمازيغية'] === undefined) o['اللغة الأمازيغية'] = o['القبائلية']; });
+    document.querySelectorAll('.calc-grade-input').forEach(i => {
+      if (sv[i.dataset.name] !== undefined) i.value = sv[i.dataset.name];
+    });
+    document.querySelectorAll('.calc-exempt-input').forEach(i => {
+      if (ex[i.dataset.name]) {
+        i.checked = true;
+        const gi = document.querySelector('.calc-grade-input[data-name="' + i.dataset.name + '"]');
+        if (gi) gi.disabled = true;
+      }
+    });
+    calcCompute();
+  } catch(e) {}
+}
+function calcExemptToggle(el) {
+  const name = el.dataset.name;
+  const gi = document.querySelector('.calc-grade-input[data-name="' + name + '"]');
+  if (gi) gi.disabled = el.checked;
+  calcCompute();
+}
+function calcCompute() {
+  const s = document.getElementById('calc-stream').value;
+  if (!s) return;
+  let t = 0, cs = 0, f = 0;
+  const store = {}, exempt = {};
+  let bad = 0;
+  document.querySelectorAll('.calc-grade-input').forEach(i => {
+    const name = i.dataset.name;
+    const v = parseFloat(i.value), c = parseFloat(i.dataset.coef);
+    const exInput = document.querySelector('.calc-exempt-input[data-name="' + name + '"]');
+    const isExempt = exInput && exInput.checked;
+    if (!isNaN(v) && v >= 0 && v <= 20) store[name] = v;
+    if (isExempt) { exempt[name] = true; i.style.borderColor = ''; return; }
+    const wrong = i.validity.badInput || (i.value !== '' && !(v >= 0 && v <= 20));
+    i.style.borderColor = wrong ? '#e74c3c' : '';
+    if (wrong) bad++;
+    if (!isNaN(v) && v >= 0 && v <= 20) { t += v * c; cs += c; f++; }
+  });
+  try {
+    localStorage.setItem('bac_grades_' + s, JSON.stringify(store));
+    localStorage.setItem('bac_exempt_' + s, JSON.stringify(exempt));
+  } catch(e) {}
+  const b = document.getElementById('calc-result');
+  if (b && bad) { b.innerHTML = '<div class="info-box" style="margin-top:20px;"><p>⚠️ صحّح النقاط المحددة بالأحمر: يجب أن تكون بين 0 و20.</p></div>'; return; }
+  if (!b || cs === 0) { if (b) b.innerHTML = ''; return; }
+  const avg = t / cs;
+  const verdict = avg >= 18 ? '🌟 ممتاز' : avg >= 16 ? '🌟 جيد جدًا' : avg >= 14 ? '✅ جيد' : avg >= 12 ? '✅ قريب من الجيد' : avg >= 10 ? '👍 مقبول' : '⚠️ يحتاج تحسين';
+  const exN = Object.keys(exempt).length;
+  b.innerHTML = '<div class="calc-result-box"><div class="avg">' + avg.toFixed(2) + '</div><div class="lbl" style="opacity:0.9; font-size:0.95rem;">معدلك المتوقع من 20</div><div class="total">' + verdict + ' — ' + f + ' مادة' + (exN > 0 ? ' · ' + exN + ' معفى' : '') + '</div></div>';
+}
+</script>
+
+<!-- بومودورو -->
+<script>
+var pomoInt = null, pomoSec = 1500, pomoRun = false, pomoMode = 'work', pomoMin = 25;
+function pomoFmt(s) { const m = Math.floor(s/60), sc = s%60; return (m<10?'0':'')+m+':'+(sc<10?'0':'')+sc; }
+function pomoRender() {
+  const e = document.getElementById('pomo-timer'); if (e) e.textContent = pomoFmt(pomoSec);
+  const b = document.getElementById('pomo-start'); if (b) b.textContent = pomoRun ? '⏸️ إيقاف' : '▶️ ابدأ';
+}
+function pomoBeep() {
+  try { const c = new (window.AudioContext||window.webkitAudioContext)(); const o = c.createOscillator(), g = c.createGain(); o.connect(g); g.connect(c.destination); o.frequency.value = 880; g.gain.setValueAtTime(0.25, c.currentTime); g.gain.exponentialRampToValueAtTime(0.001, c.currentTime+0.8); o.start(); o.stop(c.currentTime+0.8); } catch(e) {}
+}
+function pomoRecord() {
+  try {
+    const t = new Date().toDateString();
+    const st = JSON.parse(localStorage.getItem('bac_pomo_stats') || '{"total":0,"minutes":0,"daily":{}}');
+    st.total = (st.total || 0) + 1;
+    st.minutes = (st.minutes || 0) + pomoMin;
+    if (!st.daily) st.daily = {};
+    st.daily[t] = (st.daily[t] || 0) + 1;
+    localStorage.setItem('bac_pomo_stats', JSON.stringify(st));
+    pomoRenderStats();
+  } catch(e) {}
+  pointsAdd('sessions', 1);
+  pointsAdd('points', 10);
+  logActivity('pomo');
+}
+function pomoRenderStats() {
+  try {
+    const st = JSON.parse(localStorage.getItem('bac_pomo_stats') || '{"total":0,"minutes":0,"daily":{}}');
+    const t = new Date().toDateString();
+    const tc = (st.daily && st.daily[t]) || 0;
+    const a = document.getElementById('pomo-stat-today'); if (a) a.textContent = tc;
+    const b = document.getElementById('pomo-stat-total'); if (b) b.textContent = st.total || 0;
+    const c = document.getElementById('pomo-stat-min'); if (c) c.textContent = st.minutes || 0;
+  } catch(e) {}
+}
+var pomoEnd = 0;
+function pomoTick() {
+  pomoSec = Math.max(0, Math.ceil((pomoEnd - Date.now()) / 1000));
+  pomoRender();
+  if (pomoSec <= 0) {
+    pomoStop(); pomoBeep();
+    if (pomoMode === 'work') pomoRecord();
+    const m = { work: 'وقت العمل', short: 'الراحة القصيرة', long: 'الراحة الطويلة' };
+    setTimeout(() => alert('⏰ انتهى ' + m[pomoMode] + '!'), 100);
+    return;
+  }
+}
+function pomoStart() { if (pomoRun || pomoSec <= 0) return; pomoRun = true; pomoEnd = Date.now() + pomoSec * 1000; pomoInt = setInterval(pomoTick, 1000); pomoRender(); }
+function pomoStop() { pomoRun = false; if (pomoInt) clearInterval(pomoInt); pomoInt = null; pomoRender(); }
+function pomoToggle() { if (pomoRun) pomoStop(); else pomoStart(); }
+function pomoReset() { pomoStop(); pomoSec = pomoMin * 60; pomoRender(); }
+function pomoSetMode(m, min, btn) {
+  pomoStop(); pomoMode = m; pomoMin = min; pomoSec = min * 60;
+  const e = document.getElementById('pomo-mode');
+  if (e) e.textContent = m === 'work' ? '🎯 وقت العمل' : m === 'short' ? '☕ راحة قصيرة' : '🛋️ راحة طويلة';
+  document.querySelectorAll('.pomo-mode-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  pomoRender();
+}
+pomoRender();
+pomoRenderStats();
+</script>
+
+<!-- الملاحظات -->
+<script>
+(function() {
+  const a = document.getElementById('notes-area'), c = document.getElementById('notes-count'), s = document.getElementById('notes-status');
+  if (!a) return;
+  try { const sv = localStorage.getItem('bac_notes'); if (sv) a.value = sv; } catch(e) {}
+  function upd() { if (c) c.textContent = a.value.length + ' حرف'; }
+  function sav() {
+    try {
+      localStorage.setItem('bac_notes', a.value);
+      if (s) { s.textContent = '✓ تم الحفظ'; clearTimeout(s._t); s._t = setTimeout(() => s.textContent = '💾 يُحفظ تلقائيًا', 1200); }
+    } catch(e) {}
+  }
+  a.addEventListener('input', () => { upd(); sav(); });
+  upd();
+})();
+function notesClear() {
+  const a = document.getElementById('notes-area');
+  if (!a || !confirm('هل تريد مسح كل الملاحظات؟')) return;
+  a.value = '';
+  try { localStorage.removeItem('bac_notes'); } catch(e) {}
+  const c = document.getElementById('notes-count'); if (c) c.textContent = '0 حرف';
+  const s = document.getElementById('notes-status'); if (s) s.textContent = '✓ تم المسح';
+}
+</script>
+
+<!-- محاكاة الامتحان -->
+<script>
+var simSec = 0, simRun = false, simInt = null, simTotal = 0;
+function simFmt(s) { const h = Math.floor(s/3600), m = Math.floor((s%3600)/60), sc = s%60; return (h<10?'0':'')+h+':'+(m<10?'0':'')+m+':'+(sc<10?'0':'')+sc; }
+function simUpdateDuration() {
+  const s = document.getElementById('sim-subject').value, t = document.getElementById('sim-timer');
+  if (!s) { t.textContent = '00:00:00'; simSec = 0; simTotal = 0; return; }
+  simTotal = Math.round(parseFloat(s) * 3600);
+  simSec = simTotal;
+  t.textContent = simFmt(simSec);
+  const w = document.getElementById('sim-warning'); if (w) w.classList.remove('show', 'danger');
+  simStop();
+}
+function simToggle() { if (simSec === 0) { alert('اختر مادة أولاً'); return; } if (simRun) simStop(); else simStart(); }
+function simStart() {
+  simRun = true;
+  const simEnd = Date.now() + simSec * 1000;
+  document.getElementById('sim-start').textContent = '⏸️ إيقاف';
+  simInt = setInterval(() => {
+    simSec = Math.max(0, Math.ceil((simEnd - Date.now()) / 1000));
+    document.getElementById('sim-timer').textContent = simFmt(Math.max(0, simSec));
+    const w = document.getElementById('sim-warning');
+    if (simSec <= 600 && simSec > 60) { w.classList.add('show'); w.classList.remove('danger'); w.textContent = '⚠️ تبقّى أقل من 10 دقائق!'; }
+    if (simSec <= 60 && simSec > 0) { w.classList.add('show', 'danger'); w.textContent = '🚨 تبقّت دقيقة!'; }
+    if (simSec <= 0) { simStop(); w.textContent = '⏰ انتهى الوقت!'; w.classList.add('show', 'danger'); try { alert('⏰ انتهى وقت الامتحان!'); } catch(e) {} }
+  }, 1000);
+}
+function simStop() { simRun = false; if (simInt) clearInterval(simInt); simInt = null; const b = document.getElementById('sim-start'); if (b) b.textContent = '▶️ ابدأ'; }
+function simReset() { simStop(); simSec = simTotal; document.getElementById('sim-timer').textContent = simFmt(simSec); const w = document.getElementById('sim-warning'); if (w) w.classList.remove('show', 'danger'); }
+simReset();
+</script>
+
+<!-- تتبع المراجعة -->
+<script>
+const TRACK_CHAPTERS = {
+  sciences: { 'الرياضيات': ['النهايات','الاشتقاق','اللوغاريتمية','الأسية','المركبة','المتتاليات','الاحتمالات','الهندسة'], 'الفيزياء': ['الميكانيك','الكهرباء','النووية','الكيميائية'], 'علوم الطبيعة': ['التركيب الضوئي','التنفس','الوراثة','المناعة','الجيولوجيا'], 'العربية': ['النصوص','القواعد','البلاغة','الأدب'] },
+  math: { 'الرياضيات': ['النهايات','الاشتقاق','اللوغاريتمية','الأسية','المركبة','المتتاليات','الاحتمالات','الهندسة','الحسابيات'], 'الفيزياء': ['الميكانيك','الكهرباء','النووية'], 'العربية': ['النصوص','القواعد','البلاغة'], 'الفلسفة': ['الإشكالية','المقالة'] },
+  tech: { 'الرياضيات': ['النهايات','الاشتقاق','المركبة','المتتاليات','الاحتمالات'], 'الفيزياء': ['الميكانيك','الكهرباء','النووية'], 'التكنولوجيا': ['الآليات','الكهرباء','المدنية','الكهربائية'], 'العربية': ['النصوص','القواعد'] },
+  gestion: { 'المحاسبة': ['الميزانية','النتائج','التدفقات','التحليل'], 'الاقتصاد': ['العام','التنظيم'], 'الرياضيات': ['النهايات','الاشتقاق','الاحتمالات'], 'القانون': ['المدني','التجاري'], 'التاريخ والجغرافيا': ['التاريخ','الجغرافيا'] },
+  lettres: { 'العربية': ['النصوص','القواعد','البلاغة','الأدب'], 'الفلسفة': ['الإشكالية','المقالة','المذاهب'], 'التاريخ والجغرافيا': ['التاريخ','الجغرافيا'], 'الفرنسية': ['النصوص','القواعد'], 'الإنجليزية': ['النصوص','القواعد'] },
+  langues: { 'العربية': ['النصوص','القواعد'], 'الفرنسية': ['النصوص','القواعد','التعبير'], 'الإنجليزية': ['النصوص','القواعد','التعبير'], 'اللغة الثالثة': ['النصوص','القواعد'], 'الفلسفة': ['الإشكالية','المقالة'] }
+};
+function trGetAll() { try { return JSON.parse(localStorage.getItem('bac_tracking') || '{}'); } catch(e) { return {}; } }
+function trSaveAll(o) { try { localStorage.setItem('bac_tracking', JSON.stringify(o)); } catch(e) {} }
+function trLoad() {
+  const s = document.getElementById('tr-stream').value, g = document.getElementById('tr-grid');
+  if (!g) return;
+  if (!s) { g.innerHTML = '<p style="text-align:center; color:#94a3b8; padding:20px;">اختر شعبة</p>'; return; }
+  const data = trGetAll()[s] || {}, subs = TRACK_CHAPTERS[s] || {};
+  let h = '';
+  Object.entries(subs).forEach(e => {
+    const sub = e[0], chs = e[1];
+    const done = chs.filter(c => data[sub + '|' + c]).length;
+    const pct = Math.round(done / chs.length * 100);
+    h += '<div class="track-card"><h4>' + sub + '<span style="color:#4facfe;">' + pct + '%</span></h4><div class="track-progress"><div class="track-progress-fill" style="width:' + pct + '%;"></div></div><div class="track-chapters">';
+    chs.forEach(c => {
+      const d = !!data[sub + '|' + c];
+      h += '<label class="track-chapter' + (d ? ' done' : '') + '"><input type="checkbox"' + (d ? ' checked' : '') + ' onchange="trToggle(\'' + s + '\',\'' + sub + '\',\'' + c + '\',this.checked)"><span class="ch-name">' + c + '</span></label>';
+    });
+    h += '</div></div>';
+  });
+  g.innerHTML = h;
+}
+function trToggle(s, sub, ch, ck) {
+  const all = trGetAll();
+  if (!all[s]) all[s] = {};
+  const k = sub + '|' + ch;
+  if (ck) { all[s][k] = true;
+    if (!all._awarded) all._awarded = {};
+    if (!all._awarded[s + '|' + k]) { all._awarded[s + '|' + k] = true; pointsAdd('chapters', 1); pointsAdd('points', 3); }
+    logActivity('track'); }
+  else delete all[s][k];
+  trSaveAll(all);
+  trLoad();
+}
+trLoad();
+</script>
+
+<!-- التقويم -->
+<script>
+var calCur = new Date();
+function calGetAct() { try { return JSON.parse(localStorage.getItem('bac_activity') || '{}'); } catch(e) { return {}; } }
+function calRender() {
+  const g = document.getElementById('cal-grid'), mEl = document.getElementById('cal-month');
+  if (!g) return;
+  const y = calCur.getFullYear(), m = calCur.getMonth();
+  try { mEl.textContent = calCur.toLocaleDateString('ar-DZ', { month: 'long', year: 'numeric' }); } catch(e) { mEl.textContent = (m+1) + '/' + y; }
+  const days = ['أحد','اثنين','ثلاثاء','أربعاء','خميس','جمعة','سبت'];
+  let h = '';
+  days.forEach(d => h += '<div class="calendar-day-name">' + d + '</div>');
+  const first = new Date(y, m, 1).getDay();
+  const lastD = new Date(y, m+1, 0).getDate();
+  const prevL = new Date(y, m, 0).getDate();
+  for (let i = first - 1; i >= 0; i--) h += '<div class="calendar-day other-month">' + (prevL - i) + '</div>';
+  const today = new Date().toDateString(), act = calGetAct();
+  for (let d = 1; d <= lastD; d++) {
+    const k = new Date(y, m, d).toDateString();
+    const cls = ['calendar-day'];
+    if (k === today) cls.push('today');
+    if (act[k]) cls.push('has-activity');
+    h += '<div class="' + cls.join(' ') + '">' + d + '</div>';
+  }
+  const total = first + lastD, rem = (7 - total % 7) % 7;
+  for (let i = 1; i <= rem; i++) h += '<div class="calendar-day other-month">' + i + '</div>';
+  g.innerHTML = h;
+}
+function calPrev() { calCur.setDate(1); calCur.setMonth(calCur.getMonth() - 1); calRender(); }
+function calNext() { calCur.setDate(1); calCur.setMonth(calCur.getMonth() + 1); calRender(); }
+calRender();
+</script>
+
+<!-- تصدير / استيراد -->
+<script>
+function dataExport() {
+  const d = {};
+  for (let i = 0; i < localStorage.length; i++) {
+    const k = localStorage.key(i);
+    if (k && k.startsWith('bac_')) d[k] = localStorage.getItem(k);
+  }
+  const b = new Blob([JSON.stringify(d, null, 2)], { type: 'application/json' });
+  const u = URL.createObjectURL(b);
+  const a = document.createElement('a');
+  a.href = u; a.download = 'bac-data-' + new Date().toISOString().slice(0, 10) + '.json';
+  a.click(); URL.revokeObjectURL(u);
+}
+function dataImport(ev) {
+  const f = ev.target.files[0];
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = function(e) {
+    try {
+      const d = JSON.parse(e.target.result);
+      let c = 0;
+      Object.entries(d).forEach(ent => { if (ent[0].startsWith('bac_')) { localStorage.setItem(ent[0], ent[1]); c++; } });
+      alert('✅ تم استيراد ' + c + ' عنصر. أعد تحميل الصفحة.');
+    } catch(er) { alert('❌ الملف غير صالح'); }
+  };
+  r.readAsText(f);
+}
+function dataClearAll() {
+  if (!confirm('⚠️ سيتم مسح كل بياناتك نهائيًا. متأكد؟')) return;
+  const ks = [];
+  for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('bac_')) ks.push(k); }
+  ks.forEach(k => localStorage.removeItem(k));
+  alert('✅ تم المسح. سيتم إعادة التحميل.');
+  location.reload();
+}
+</script>
+
+<!-- الحاسبة العلمية -->
+<script>
+var sciExpr = '', sciDeg = true, sciPi = false;
+function sciMode() { sciDeg = !sciDeg; document.getElementById('sci-mode').textContent = sciDeg ? 'DEG (درجات)' : 'RAD (راديان)'; }
+function sciRender() { const e = document.getElementById('sci-display'); if (e) e.textContent = sciExpr || '0'; }
+function sciVal(v) { if (sciPi || /\)$/.test(sciExpr)) sciExpr += '×'; sciPi = false; sciExpr += v; sciRender(); }
+function sciParen(p) { if (p === '(' && /[0-9)]$/.test(sciExpr)) sciExpr += '×'; sciPi = false; sciExpr += p; sciRender(); }
+function sciOp(o) { sciPi = false; sciExpr += o; sciRender(); }
+function sciFn(f) { if (/[0-9)]$/.test(sciExpr)) sciExpr += '×'; sciPi = f === 'π'; sciExpr += sciPi ? '3.1416' : f + '('; sciRender(); }
+function sciClear() { sciPi = false; sciExpr = ''; sciRender(); }
+function sciBack() { sciPi = false; sciExpr = sciExpr.slice(0, -1); sciRender(); }
+function sciEval() {sciPi = false; 
+  try {
+    let ex = sciExpr.replace(/×/g, '*').replace(/÷/g, '/').replace(/π/g, Math.PI)
+      .replace(/sin\(/g, 'Math.sin(' + (sciDeg ? 'Math.PI/180*' : '')).replace(/cos\(/g, 'Math.cos(' + (sciDeg ? 'Math.PI/180*' : '')).replace(/tan\(/g, 'Math.tan(' + (sciDeg ? 'Math.PI/180*' : ''))
+      .replace(/log\(/g, 'Math.log10(').replace(/√\(/g, 'Math.sqrt(').replace(/\^/g, '**');
+    const open = (ex.match(/\(/g) || []).length - (ex.match(/\)/g) || []).length;
+    if (open > 0) ex += ')'.repeat(open);
+    const val = Function('"use strict";return(' + ex + ')')();
+    if (!Number.isFinite(val)) throw new Error('invalid');
+    sciExpr = String(parseFloat(val.toFixed(10)));
+    sciRender();
+  } catch(e) { sciExpr = 'خطأ'; sciRender(); setTimeout(() => { sciExpr = ''; sciRender(); }, 1500); }
+}
+sciRender();
+</script>
+
+<!-- Quiz -->
+<script>
+const QUIZ_BANK = [
+  { q: 'مشتق x²؟', opts: ['2x','x','x³/3','2'], a: 0 },
+  { q: 'log₁₀(100)؟', opts: ['1','2','10','100'], a: 1 },
+  { q: 'حل x+5=12؟', opts: ['5','6','7','8'], a: 2 },
+  { q: '25 من 100؟', opts: ['0.25%','2.5%','25%','250%'], a: 2 },
+  { q: '√144؟', opts: ['11','12','13','14'], a: 1 },
+  { q: 'مؤلف "الأسود يليق بك"؟', opts: ['أحلام مستغانمي','نجيب محفوظ','طه حسين','محمود درويش'], a: 0 },
+  { q: 'وحدة القوة؟', opts: ['جول','نيوتن','واط','أمبير'], a: 1 },
+  { q: 'عاصمة الجزائر؟', opts: ['وهران','قسنطينة','الجزائر','عنابة'], a: 2 },
+  { q: 'سنة استقلال الجزائر؟', opts: ['1954','1962','1958','1965'], a: 1 },
+  { q: 'سفينة الصحراء؟', opts: ['الحصان','الجمل','الفيل','الأسد'], a: 1 },
+  { q: 'أطول سورة؟', opts: ['البقرة','آل عمران','النساء','الفاتحة'], a: 0 },
+  { q: 'أول رئيس للجزائر؟', opts: ['هواري بومدين','أحمد بن بلة','الشاذلي','بوتفليقة'], a: 1 },
+  { q: '7 × 8؟', opts: ['54','56','58','64'], a: 1 },
+  { q: 'أصغر دولة؟', opts: ['موناكو','الفاتيكان','سان مارينو','ناورو'], a: 1 },
+  { q: 'غاز التركيب الضوئي؟', opts: ['الأكسجين','ثاني أكسيد الكربون','النيتروجين','الهيدروجين'], a: 1 }
+];
+var quizCur = [], quizAns = 0, quizScore = 0;
+function quizNew() {
+  quizCur = QUIZ_BANK.slice().sort(() => Math.random() - 0.5).slice(0, 5);
+  quizAns = 0; quizScore = 0;
+  quizRender();
+  const r = document.getElementById('quiz-result'); if (r) r.innerHTML = '';
+}
+function quizRender() {
+  const b = document.getElementById('quiz-box'); if (!b) return;
+  let h = '';
+  quizCur.forEach((q, qi) => {
+    h += '<div class="quiz-q"><h4>سؤال ' + (qi+1) + ': ' + q.q + '</h4>';
+    q.opts.forEach((o, oi) => { h += '<label class="quiz-opt" onclick="quizPick(' + qi + ',' + oi + ',this)">' + o + '</label>'; });
+    h += '</div>';
+  });
+  b.innerHTML = h;
+}
+function quizPick(qi, oi, el) {
+  const q = quizCur[qi];
+  if (q._done) return;
+  q._done = true;
+  const opts = el.parentElement.querySelectorAll('.quiz-opt');
+  opts.forEach((o, i) => { if (i === q.a) o.classList.add('correct'); else if (i === oi) o.classList.add('wrong'); });
+  if (oi === q.a) quizScore++;
+  quizAns++;
+  if (quizAns === quizCur.length) {
+    const r = document.getElementById('quiz-result');
+    if (r) {
+      const p = Math.round(quizScore / quizCur.length * 100);
+      const m = p === 100 ? '🌟 ممتاز!' : p >= 60 ? '👍 جيد' : '📚 راجع أكثر';
+      r.innerHTML = '<div class="quiz-result"><div class="score">' + quizScore + '/' + quizCur.length + '</div><div>' + m + '</div></div>';
+      pointsOnce('quiz', quizScore * 5);
+    }
+  }
+}
+quizNew();
+</script>
+
+<!-- دليل الشعب -->
+<script>
+(function() {
+  const t = document.getElementById('guide-table');
+  if (!t) return;
+  const rows = [
+    ['🔬 علوم تجريبية', 'علوم الطبيعة (6) · الفيزياء (5) · الرياضيات (5)', 'طب · صيدلة · بيولوجيا'],
+    ['📐 رياضيات', 'الرياضيات (7) · الفيزياء (6)', 'هندسة · إعلام آلي'],
+    ['⚙️ تقني رياضي', 'التكنولوجيا (7) · الرياضيات (6) · الفيزياء (6)', 'هندسة · معاهد تقنية'],
+    ['📊 تسيير واقتصاد', 'المحاسبة (6) · الاقتصاد (5) · الرياضيات (5)', 'تجارة · مالية · محاسبة'],
+    ['📚 آداب وفلسفة', 'العربية (6) · الفلسفة (6) · التاريخ (4)', 'لغات · حقوق · صحافة'],
+    ['🌍 لغات أجنبية', 'العربية (5) · الفرنسية (5) · الإنجليزية (5)', 'ترجمة · علاقات دولية']
+  ];
+  let h = '<thead><tr><th>الشعبة</th><th>أهم المعاملات</th><th>الآفاق</th></tr></thead><tbody>';
+  rows.forEach(r => h += '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td></tr>');
+  h += '</tbody>';
+  t.innerHTML = h;
+})();
+</script>
+
+<!-- المختبر -->
+<script>
+function labSwitchTab(tab, el) {
+  document.querySelectorAll('.lab-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.lab-pane').forEach(p => p.classList.remove('active'));
+  if (el) el.classList.add('active');
+  const pane = document.getElementById('lab-' + tab);
+  if (pane) pane.classList.add('active');
+  if (tab === 'schedule') schRender();
+  if (tab === 'glossary') glRender();
+  if (tab === 'mindmap') mmRender();
+  if (tab === 'learningtest') ltRender();
+  if (tab === 'flashcards') fcRender();
+}
+function fcGet() { return readList('bac_flashcards'); }
+function fcSave(arr) { try { localStorage.setItem('bac_flashcards', JSON.stringify(arr)); } catch(e) {} }
+function fcRender() {
+  const list = fcGet();
+  const box = document.getElementById('fc-list');
+  if (!box) return;
+  if (!list.length) { box.innerHTML = '<p style="text-align:center;color:#94a3b8;padding:20px;">📭 لا بطاقات — أضف أول بطاقة!</p>'; return; }
+  let h = '<div class="fc-grid">';
+  list.forEach((c, i) => {
+    h += '<div class="fc-card" onclick="fcFlip(' + i + ',this)">' +
+      '<div class="fc-q">' + esc(c.q) + '</div>' +
+      '<div class="fc-a" style="display:none;">' + esc(c.a) + '</div>' +
+      '<div class="fc-actions"><button class="fc-btn" onclick="event.stopPropagation();fcDel(' + i + ')">✖</button></div>' +
+      '</div>';
+  });
+  h += '</div>';
+  box.innerHTML = h;
+}
+function fcFlip(i, el) {
+  el.classList.toggle('flipped');
+  const a = el.querySelector('.fc-a');
+  if (a) a.style.display = a.style.display === 'none' ? 'block' : 'none';
+}
+function fcAdd() {
+  const q = document.getElementById('fc-q').value.trim();
+  const a = document.getElementById('fc-a').value.trim();
+  if (!q || !a) { alert('اكتب السؤال والجواب'); return; }
+  const list = fcGet();
+  list.push({ q, a, at: Date.now() });
+  fcSave(list);
+  document.getElementById('fc-q').value = '';
+  document.getElementById('fc-a').value = '';
+  fcRender();
+  pointsAdd('points', 2);
+}
+function fcDel(i) {
+  const list = fcGet();
+  list.splice(i, 1);
+  fcSave(list);
+  fcRender();
+}
+
+const EB_BANK = {
+  math: [
+    { q: 'مشتق x²؟', opts: ['2x','x','x³/3','2'], a: 0 },
+    { q: 'log₁₀(100)؟', opts: ['1','2','10','100'], a: 1 },
+    { q: 'حل x+5=12؟', opts: ['5','6','7','8'], a: 2 },
+    { q: '√144؟', opts: ['11','12','13','14'], a: 1 },
+    { q: '7 × 8؟', opts: ['54','56','58','64'], a: 1 },
+    { q: 'مشتق sin(x)؟', opts: ['cos(x)','-cos(x)','-sin(x)','sin(x)'], a: 0 },
+    { q: 'مشتق cos(x)؟', opts: ['sin(x)','-sin(x)','cos(x)','-cos(x)'], a: 1 },
+    { q: 'العدد e ≈؟', opts: ['2.718','3.14','1.618','1.414'], a: 0 }
+  ],
+  physics: [
+    { q: 'وحدة القوة؟', opts: ['جول','نيوتن','واط','أمبير'], a: 1 },
+    { q: 'سرعة الضوء؟', opts: ['3×10⁶','3×10⁸','3×10¹⁰','3×10⁴'], a: 1 },
+    { q: 'قانون نيوتن الثاني؟', opts: ['F=ma','E=mc²','V=IR','P=mg'], a: 0 },
+    { q: 'وحدة الطاقة؟', opts: ['نيوتن','واط','جول','كلفن'], a: 2 },
+    { q: 'التيار الكهربائي يقاس بـ؟', opts: ['فولت','أمبير','أوم','واط'], a: 1 }
+  ],
+  sciences: [
+    { q: 'أين يُنتج معظم ATP في الخلية؟', opts: ['النواة','الميتوكوندري','الريبوسوم','جهاز غولجي'], a: 1 },
+    { q: 'غاز التركيب الضوئي؟', opts: ['الأكسجين','ثاني أكسيد الكربون','النيتروجين','الهيدروجين'], a: 1 },
+    { q: 'وحدة الوراثة؟', opts: ['الكروموسوم','الجين','النواة','الريبوسوم'], a: 1 },
+    { q: 'عدد الكروموسومات في الإنسان؟', opts: ['23','46','44','22'], a: 1 },
+    { q: 'مقر التركيب الضوئي؟', opts: ['الميتوكوندريا','البلاستيدة الخضراء','النواة','الفجوة'], a: 1 }
+  ],
+  arabic: [
+    { q: 'ما حكم الفاعل في الإعراب؟', opts: ['مرفوع','منصوب','مجرور','مجزوم'], a: 0 },
+    { q: 'أطول سورة في القرآن؟', opts: ['البقرة','آل عمران','النساء','الفاتحة'], a: 0 },
+    { q: 'مؤلف "الأسود يليق بك"؟', opts: ['أحلام مستغانمي','نجيب محفوظ','طه حسين','محمود درويش'], a: 0 },
+    { q: 'عدد حروف اللغة العربية؟', opts: ['26','28','29','30'], a: 1 },
+    { q: 'البحر الذي نُظمت عليه معلقة امرئ القيس؟', opts: ['الطويل','البسيط','الكامل','الوافر'], a: 0 }
+  ],
+  philosophy: [
+    { q: 'صاحب "نقد العقل الخالص"؟', opts: ['كانط','ديكارت','هيوم','سارتر'], a: 0 },
+    { q: 'من رواد المذهب التجريبي؟', opts: ['أفلاطون','ديكارت','جون لوك','سبينوزا'], a: 2 },
+    { q: 'صاحب "أنا أفكر إذن أنا موجود"؟', opts: ['أفلاطون','ديكارت','كانط','أرسطو'], a: 1 },
+    { q: 'من هو "أبو الفلسفة"؟', opts: ['سقراط','أرسطو','أفلاطون','طاليس'], a: 0 },
+    { q: 'المذهب الذي يقول "الوجود سابق للماهية"؟', opts: ['المثالية','الوجودية','العقلانية','التجريبية'], a: 1 }
+  ],
+  history: [
+    { q: 'متى اندلعت الثورة التحريرية؟', opts: ['8 ماي 1945','1 نوفمبر 1954','20 أوت 1955','5 جويلية 1962'], a: 1 },
+    { q: 'سنة استقلال الجزائر؟', opts: ['1954','1962','1958','1965'], a: 1 },
+    { q: 'أول رئيس للجزائر المستقلة؟', opts: ['هواري بومدين','أحمد بن بلة','الشاذلي','بوتفليقة'], a: 1 },
+    { q: 'عاصمة الجزائر؟', opts: ['وهران','قسنطينة','الجزائر','عنابة'], a: 2 },
+    { q: 'سفينة الصحراء؟', opts: ['الحصان','الجمل','الفيل','الأسد'], a: 1 }
+  ],
+  english: [
+    { q: 'Past participle of "write"?', opts: ['wrote','written','writed','writing'], a: 1 },
+    { q: 'Opposite of "increase"?', opts: ['decrease','raise','grow','add'], a: 0 },
+    { q: 'What is the capital of Algeria?', opts: ['Oran','Algiers','Constantine','Annaba'], a: 1 },
+    { q: 'The past simple of "go" is:', opts: ['goed','went','gone','going'], a: 1 },
+    { q: 'Plural of "child"?', opts: ['childs','children','childrens','child'], a: 1 }
+  ]
+};
+var ebCurrent = [], ebScore = 0, ebAnswered = 0;
+function ebStart() {
+  const subj = document.getElementById('eb-subject').value;
+  const box = document.getElementById('eb-box');
+  if (!subj) { box.innerHTML = ''; return; }
+  const bank = EB_BANK[subj] || [];
+  if (!bank.length) { box.innerHTML = '<p>لا أسئلة لهذه المادة بعد.</p>'; return; }
+  ebCurrent = bank.slice().sort(() => Math.random() - 0.5).slice(0, 5);
+  ebScore = 0; ebAnswered = 0;
+  let h = '';
+  ebCurrent.forEach((q, qi) => {
+    q._done = false;
+    h += '<div class="quiz-q"><h4>سؤال ' + (qi+1) + ': ' + q.q + '</h4>';
+    q.opts.forEach((o, oi) => {
+      h += '<label class="quiz-opt" onclick="ebPick(' + qi + ',' + oi + ',this)">' + o + '</label>';
+    });
+    h += '</div>';
+  });
+  box.innerHTML = h;
+}
+function ebPick(qi, oi, el) {
+  const q = ebCurrent[qi];
+  if (q._done) return;
+  q._done = true;
+  const opts = el.parentElement.querySelectorAll('.quiz-opt');
+  opts.forEach((o, i) => {
+    if (i === q.a) o.classList.add('correct');
+    else if (i === oi) o.classList.add('wrong');
+  });
+  if (oi === q.a) ebScore++;
+  ebAnswered++;
+  if (ebAnswered === ebCurrent.length) {
+    const p = Math.round(ebScore / ebCurrent.length * 100);
+    let msg = p === 100 ? '🌟 ممتاز!' : p >= 60 ? '👍 جيد' : '📚 راجع أكثر';
+    const box = document.getElementById('eb-box');
+    box.innerHTML += '<div class="quiz-result"><div class="score">' + ebScore + '/' + ebCurrent.length + '</div><div>' + msg + '</div></div>';
+    pointsOnce('eb_' + document.getElementById('eb-subject').value, ebScore * 3);
+  }
+}
+
+const LT_QUESTIONS = [
+  { q: 'عندما تدرس درسًا جديدًا، تفضل:', opts: [{ t: 'قراءة الملخصات ومشاهدة الصور', type: 'V' }, { t: 'الاستماع للشرح', type: 'A' }, { t: 'التطبيق العملي', type: 'K' }] },
+  { q: 'في القسم، تتعلم أفضل عندما:', opts: [{ t: 'تأخذ ملاحظات مكتوبة', type: 'V' }, { t: 'تشارك في النقاش', type: 'A' }, { t: 'تتحرك وتجرب', type: 'K' }] },
+  { q: 'لتتذكر معلومة صعبة، تفعل:', opts: [{ t: 'ترسمها/تخيلها', type: 'V' }, { t: 'ترددها بصوت عال', type: 'A' }, { t: 'تكتبها بيدك', type: 'K' }] },
+  { q: 'أثناء المراجعة:', opts: [{ t: 'أفضل الصور والرسوم', type: 'V' }, { t: 'أفضل التسجيلات الصوتية', type: 'A' }, { t: 'أفضل الحركة والتطبيق', type: 'K' }] },
+  { q: 'تحفظ أفضل:', opts: [{ t: 'بقراءة الكتاب', type: 'V' }, { t: 'بالسماع', type: 'A' }, { t: 'بالكتابة واللمس', type: 'K' }] },
+  { q: 'عندما تشتت:', opts: [{ t: 'تنظر لشيء جميل', type: 'V' }, { t: 'تسمع شيئًا', type: 'A' }, { t: 'تتحرك', type: 'K' }] },
+  { q: 'تفضل الامتحان:', opts: [{ t: 'بالصور والرسوم', type: 'V' }, { t: 'بالأسئلة الشفهية', type: 'A' }, { t: 'بالتطبيق العملي', type: 'K' }] },
+  { q: 'تتعلم الرياضيات بـ:', opts: [{ t: 'الرسوم البيانية', type: 'V' }, { t: 'شرح المعلم', type: 'A' }, { t: 'حل التمارين', type: 'K' }] }
+];
+var ltAnswers = {};
+function ltRender() {
+  const box = document.getElementById('lt-questions');
+  if (!box) return;
+  let h = '';
+  LT_QUESTIONS.forEach((q, qi) => {
+    h += '<div class="lt-question"><h4>سؤال ' + (qi+1) + ': ' + q.q + '</h4>';
+    q.opts.forEach((o, oi) => {
+      const sel = ltAnswers[qi] === oi ? ' selected' : '';
+      h += '<label class="lt-opt' + sel + '" onclick="ltPick(' + qi + ',' + oi + ',this)">' + o.t + '</label>';
+    });
+    h += '</div>';
+  });
+  box.innerHTML = h;
+}
+function ltPick(qi, oi, el) {
+  ltAnswers[qi] = oi;
+  const parent = el.parentElement;
+  parent.querySelectorAll('.lt-opt').forEach(o => o.classList.remove('selected'));
+  el.classList.add('selected');
+}
+function ltSubmit() {
+  if (Object.keys(ltAnswers).length < LT_QUESTIONS.length) {
+    alert('أجب على جميع الأسئلة (' + Object.keys(ltAnswers).length + '/' + LT_QUESTIONS.length + ')');
+    return;
+  }
+  let v = 0, a = 0, k = 0;
+  Object.entries(ltAnswers).forEach(([qi, oi]) => {
+    const t = LT_QUESTIONS[qi].opts[oi].type;
+    if (t === 'V') v++;
+    else if (t === 'A') a++;
+    else k++;
+  });
+  let type, desc;
+  if (v >= a && v >= k) { type = '👁️ بصري'; desc = 'تتعلم أفضل بالصور والرسوم والملخصات المرئية.'; }
+  else if (a >= v && a >= k) { type = '👂 سمعي'; desc = 'تتعلم أفضل بالاستماع والشرح الشفهي.'; }
+  else { type = '✋ حركي'; desc = 'تتعلم أفضل بالتطبيق والحركة والكتابة.'; }
+  document.getElementById('lt-result').innerHTML = '<div class="lt-result"><div class="type">' + type + '</div><p>' + desc + '</p><p style="margin-top:10px; opacity:0.9; font-size:0.9rem;">📊 النتائج: بصري ' + v + ' · سمعي ' + a + ' · حركي ' + k + '</p></div>';
+  try { localStorage.setItem('bac_learning_style', type); } catch(e) {}
+}
+
+const ELEMENTS = { H:1, He:4, Li:7, Be:9, B:11, C:12, N:14, O:16, F:19, Ne:20, Na:23, Mg:24, Al:27, Si:28, P:31, S:32, Cl:35.5, Ar:40, K:39, Ca:40, Fe:56, Cu:63.5, Zn:65, Br:80, Ag:108, I:127, Ba:137, Au:197, Hg:200, Pb:207, Mn:55, Cr:52, Ni:58.7, Co:59, Sn:119, Ti:48, Se:79, As:75, Sr:88, Pt:195 };
+function ccCompute() {
+  const f = (document.getElementById('cc-formula').value || '').trim();
+  const box = document.getElementById('cc-result');
+  if (!box) return;
+  if (!f) { box.innerHTML = ''; return; }
+  try {
+    const expanded = f.split(/[.·]/).map((part, i) => { const m = i ? part.match(/^(\d+)(.+)$/) : null; return m ? '(' + m[2] + ')' + m[1] : (i ? '(' + part + ')' : part); }).join('');
+    const tokens = expanded.match(/[A-Z][a-z]?|\d+|[()]|./g) || [];
+    const stack = [{}];
+    for (let i = 0; i < tokens.length; i++) {
+      const tk = tokens[i];
+      let n = 1;
+      const readNum = () => { if (/^\d+$/.test(tokens[i+1] || '')) n = parseInt(tokens[++i]); };
+      if (tk === '(') stack.push({});
+      else if (tk === ')') {
+        if (stack.length < 2) throw new Error('قوس زائد');
+        const group = stack.pop(); readNum();
+        const top = stack[stack.length-1];
+        for (const k in group) top[k] = (top[k] || 0) + group[k] * n;
+      } else if (ELEMENTS.hasOwnProperty(tk)) {
+        readNum();
+        const top = stack[stack.length-1];
+        top[tk] = (top[tk] || 0) + n;
+      } else throw new Error('رمز غير معروف: ' + tk);
+    }
+    if (stack.length !== 1) throw new Error('قوس غير مغلق');
+    let total = 0;
+    const details = [];
+    for (const sym in stack[0]) {
+      const num = stack[0][sym], mass = ELEMENTS[sym] * num;
+      total += mass;
+      details.push(sym + '×' + num + ' = ' + mass.toFixed(1));
+    }
+    if (total === 0) throw new Error('صيغة فارغة');
+    box.innerHTML = '<div class="cc-result"><div class="mass">' + total.toFixed(2) + ' g/mol</div><p style="margin-top:10px; font-size:0.9rem; opacity:0.9;">' + esc(f) + '</p><p style="margin-top:8px; font-size:0.82rem;">' + details.join(' + ') + '</p></div>';
+  } catch(e) {
+    box.innerHTML = '<div class="cc-result" style="background:#fee; color:#991b1b;"><p>❌ خطأ: ' + esc(e.message) + '</p><p style="font-size:0.85rem;">جرّب: H2O · CO2 · H2SO4 · NaCl</p></div>';
+  }
+}
+
+const GLOSSARY = [
+  { term: 'الوجودية', def: 'مذهب فلسفي يقول إن الإنسان يوجد أولاً ثم يصنع ماهيته بحريته (سارتر).', subj: 'فلسفة' },
+  { term: 'المثالية', def: 'مذهب يقول إن الفكرة أسبق من المادة (أفلاطون).', subj: 'فلسفة' },
+  { term: 'العقلانية', def: 'مذهب يقول إن المعرفة تأتي من العقل (ديكارت).', subj: 'فلسفة' },
+  { term: 'التجريبية', def: 'مذهب يقول إن المعرفة تأتي من التجربة والحواس (لوك، هيوم).', subj: 'فلسفة' },
+  { term: 'الماهية', def: 'ما يجعل الشيء ما هو عليه. جوهره الثابت.', subj: 'فلسفة' },
+  { term: 'التركيب الضوئي', def: 'عملية يحوّل بها النبات ثاني أكسيد الكربون والماء إلى جلوكوز وأكسجين.', subj: 'علوم' },
+  { term: 'التمثيل الغذائي', def: 'مجموع التفاعلات الكيميائية في الكائن الحي.', subj: 'علوم' },
+  { term: 'الأنزيم', def: 'بروتين يحفّز التفاعلات الكيميائية الحيوية.', subj: 'علوم' },
+  { term: 'الكروموسوم', def: 'تركيب داخل النواة يحمل المادة الوراثية (DNA).', subj: 'علوم' },
+  { term: 'المتتالية الحسابية', def: 'متتالية فيها فرق ثابت بين كل حدين (uₙ₊₁ = uₙ + r).', subj: 'رياضيات' },
+  { term: 'المتتالية الهندسية', def: 'متتالية فيها نسبة ثابتة بين كل حدين (uₙ₊₁ = q·uₙ).', subj: 'رياضيات' },
+  { term: 'النهاية', def: 'القيمة التي تقترب إليها الدالة عندما يقترب المتغير من قيمة معينة.', subj: 'رياضيات' },
+  { term: 'الاشتقاق', def: 'معدل تغير الدالة عند نقطة. يمثل ميل المماس.', subj: 'رياضيات' },
+  { term: 'اللوغاريتم', def: 'الدالة العكسية للدالة الأسية. log(a×b) = log(a) + log(b).', subj: 'رياضيات' },
+  { term: 'الأعداد المركبة', def: 'أعداد من الشكل a + bi حيث i² = -1.', subj: 'رياضيات' },
+  { term: 'قانون نيوتن الثاني', def: 'F = m·a — القوة تساوي الكتلة × التسارع.', subj: 'فيزياء' },
+  { term: 'الطاقة الحركية', def: 'طاقة الجسم المتحرك: E_k = ½mv².', subj: 'فيزياء' },
+  { term: 'الطاقة الكامنة', def: 'طاقة الجسم بسبب موقعه: E_p = mgh.', subj: 'فيزياء' },
+  { term: 'قانون أوم', def: 'V = I × R — العلاقة بين الجهد والتيار والمقاومة.', subj: 'فيزياء' }
+];
+function glRender() {
+  const box = document.getElementById('gl-list');
+  if (!box) return;
+  const q = (document.getElementById('gl-search').value || '').trim().toLowerCase();
+  const filtered = q ? GLOSSARY.filter(g => g.term.toLowerCase().includes(q) || g.def.toLowerCase().includes(q) || g.subj.includes(q)) : GLOSSARY;
+  if (!filtered.length) { box.innerHTML = '<p style="text-align:center;color:#94a3b8;padding:20px;">لا نتائج</p>'; return; }
+  let h = '';
+  filtered.forEach(g => {
+    h += '<div class="glossary-item"><span class="tag">' + g.subj + '</span><h4>' + g.term + '</h4><p>' + g.def + '</p></div>';
+  });
+  box.innerHTML = h;
+}
+
+const SCH_DAYS = ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const SCH_HOURS = ['8-9','9-10','10-11','11-12','13-14','14-15','15-16','16-17'];
+function schGet() { try { return JSON.parse(localStorage.getItem('bac_schedule') || '{}'); } catch(e) { return {}; } }
+function schSave(o) { try { localStorage.setItem('bac_schedule', JSON.stringify(o)); } catch(e) {} }
+function schRender() {
+  const table = document.getElementById('sch-table');
+  if (!table) return;
+  const data = schGet();
+  let h = '<thead><tr><th>الوقت</th>';
+  SCH_DAYS.forEach(d => h += '<th>' + d + '</th>');
+  h += '</tr></thead><tbody>';
+  SCH_HOURS.forEach(hr => {
+    h += '<tr><th>' + hr + '</th>';
+    SCH_DAYS.forEach((d, di) => {
+      const key = di + '|' + hr;
+      const val = data[key] || '';
+      h += '<td class="' + (val ? 'filled' : '') + '" onclick="schEdit(\'' + key + '\')">' + (esc(val) || '+') + '</td>';
+    });
+    h += '</tr>';
+  });
+  h += '</tbody>';
+  table.innerHTML = h;
+}
+function schEdit(key) {
+  const data = schGet();
+  const cur = data[key] || '';
+  const v = prompt('أدخل اسم المادة (أو اتركه فارغًا للمسح):', cur);
+  if (v === null) return;
+  if (v.trim()) data[key] = v.trim().substring(0, 20);
+  else delete data[key];
+  schSave(data);
+  schRender();
+}
+
+const MM_DATA = {
+  math: { root: 'الرياضيات', branches: [{ name: 'النهايات والاستمرارية', leaves: ['نهاية دالة', 'العمليات على النهايات', 'الاتصال'] }, { name: 'الاشتقاق', leaves: ['تعريف المشتق', 'قواعد الاشتقاق', 'تطبيقات'] }, { name: 'الدوال', leaves: ['اللوغاريتمية', 'الأسية', 'المركبة'] }, { name: 'المتتاليات', leaves: ['حسابية', 'هندسية', 'تقارب'] }] },
+  physics: { root: 'الفيزياء', branches: [{ name: 'الميكانيك', leaves: ['قوانين نيوتن', 'الطاقة', 'الحركة'] }, { name: 'الكهرباء', leaves: ['التيار', 'الجهد', 'المقاومة'] }, { name: 'التحولات النووية', leaves: ['النشاط الإشعاعي', 'الانحلال', 'الطاقة النووية'] }] },
+  sciences: { root: 'علوم الطبيعة', branches: [{ name: 'التركيب الضوئي', leaves: ['المرحلة الضوئية', 'المرحلة الكيميائية', 'العوامل'] }, { name: 'الوراثة', leaves: ['قوانين مندل', 'الكروموسومات', 'الهندسة الوراثية'] }, { name: 'المناعة', leaves: ['المناعة الطبيعية', 'المناعة المكتسبة', 'التلقيح'] }] },
+  arabic: { root: 'اللغة العربية', branches: [{ name: 'النصوص', leaves: ['الشعر', 'النثر', 'المقالة'] }, { name: 'القواعد', leaves: ['الإعراب', 'البلاغة', 'الصرف'] }, { name: 'الأدب', leaves: ['المدارس', 'الأعلام', 'العصور'] }] },
+  philosophy: { root: 'الفلسفة', branches: [{ name: 'الإشكالية', leaves: ['المشكلة', 'الإشكال', 'السؤال'] }, { name: 'المقالة', leaves: ['المقدمة', 'العرض', 'الخاتمة'] }, { name: 'المذاهب', leaves: ['المثالية', 'الوجودية', 'العقلانية'] }] }
+};
+function mmRender() {
+  const box = document.getElementById('mm-box');
+  if (!box) return;
+  const subj = document.getElementById('mm-subject').value;
+  const data = MM_DATA[subj];
+  if (!data) { box.innerHTML = ''; return; }
+  let h = '<div class="mm-tree"><div class="mm-root">' + data.root + '</div><div class="mm-branches">';
+  data.branches.forEach(b => {
+    h += '<div class="mm-branch"><div class="mm-node">' + b.name + '</div><div class="mm-leaves">';
+    b.leaves.forEach(l => { h += '<div class="mm-leaf">' + l + '</div>'; });
+    h += '</div></div>';
+  });
+  h += '</div></div>';
+  box.innerHTML = h;
+}
+
+function labInit() {
+  fcRender(); glRender(); schRender(); mmRender(); ltRender();
+}
+setTimeout(labInit, 300);
+onPageShow('lab', labInit);
+</script>
+
+<!-- الملف الشخصي -->
+<script>
+function profGet() { try { return JSON.parse(localStorage.getItem('bac_profile') || '{"name":"","stream":"","avatar":"🎓"}'); } catch(e) { return { name: '', stream: '', avatar: '🎓' }; } }
+function profSave(p) { try { localStorage.setItem('bac_profile', JSON.stringify(p)); } catch(e) {} }
+function profRender() {
+  const p = profGet();
+  const nameEl = document.getElementById('prof-name');
+  const streamEl = document.getElementById('prof-stream');
+  const avatarEl = document.getElementById('prof-avatar');
+  if (nameEl) nameEl.textContent = p.name || 'اضغط لتعديل الاسم';
+  if (streamEl) streamEl.textContent = p.stream || 'اضغط لتحديد شعبتك';
+  if (avatarEl) avatarEl.textContent = p.avatar || '🎓';
+  const pts = pointsGet();
+  const streak = parseInt(localStorage.getItem('bac_streak') || '0');
+  const stats = document.getElementById('prof-stats');
+  if (stats) {
+    stats.innerHTML = '' +
+      '<div class="profile-stat"><div class="num">' + (pts.points || 0) + '</div><div class="lbl">نقطة</div></div>' +
+      '<div class="profile-stat"><div class="num">' + (pts.sessions || 0) + '</div><div class="lbl">جلسة</div></div>' +
+      '<div class="profile-stat"><div class="num">' + streak + '</div><div class="lbl">Streak</div></div>' +
+      '<div class="profile-stat"><div class="num">' + (pts.todos || 0) + '</div><div class="lbl">مهمة</div></div>' +
+      '<div class="profile-stat"><div class="num">' + (pts.goals || 0) + '</div><div class="lbl">هدف</div></div>' +
+      '<div class="profile-stat"><div class="num">' + (pts.chapters || 0) + '</div><div class="lbl">فصل</div></div>';
+  }
+  chartsRender();
+}
+function profEditName() {
+  const p = profGet();
+  const v = prompt('اسمك:', p.name || '');
+  if (v === null) return;
+  p.name = v.trim().substring(0, 30);
+  profSave(p);
+  profRender();
+}
+function profEditStream() {
+  const streams = { 'sciences': 'العلوم التجريبية', 'math': 'الرياضيات', 'tech': 'تقني رياضي', 'gestion': 'تسيير واقتصاد', 'lettres': 'آداب وفلسفة', 'langues': 'لغات أجنبية' };
+  const keys = Object.keys(streams);
+  let list = 'اختر شعبتك:\n';
+  keys.forEach((k, i) => list += (i+1) + '. ' + streams[k] + '\n');
+  const v = prompt(list + '\nأدخل الرقم:', '');
+  if (!v) return;
+  const idx = parseInt(v) - 1;
+  if (idx >= 0 && idx < keys.length) {
+    const p = profGet();
+    p.stream = streams[keys[idx]];
+    profSave(p);
+    profRender();
+  }
+}
+function profEditAvatar() {
+  const avatars = ['🎓', '👨‍🎓', '👩‍🎓', '📚', '🔥', '⭐', '💪', '🌟', '🧠', '🚀'];
+  const p = profGet();
+  const v = prompt('اختر رمزًا: ' + avatars.join(' '), p.avatar || '🎓');
+  if (v === null) return;
+  const a = v.trim();
+  p.avatar = (window.Intl && Intl.Segmenter ? (Array.from(new Intl.Segmenter().segment(a))[0] || {}).segment : a.slice(0, 8)) || '🎓';
+  profSave(p);
+  profRender();
+}
+function profReset() {
+  if (!confirm('إعادة تعيين الاسم والشعبة؟')) return;
+  profSave({ name: '', stream: '', avatar: '🎓' });
+  profRender();
+}
+function shareProgress() {
+  const p = pointsGet();
+  const streak = parseInt(localStorage.getItem('bac_streak') || '0');
+  const text = '🎓 تقدمي في موقع بكالوريا الجزائر:\n' +
+    '🏆 ' + (p.points || 0) + ' نقطة\n' +
+    '🍅 ' + (p.sessions || 0) + ' جلسة بومودورو\n' +
+    '🔥 ' + streak + ' يوم متتالي\n' +
+    '📝 ' + (p.todos || 0) + ' مهمة منجزة\n' +
+    '🎯 ' + (p.goals || 0) + ' هدف محقق';
+  if (navigator.share) {
+    navigator.share({ title: 'تقدمي', text: text }).catch(() => {});
+  } else {
+    navigator.clipboard.writeText(text).then(() => alert('✅ تم نسخ النص!')).catch(() => alert(text));
+  }
+}
+function chartRenderBars(elId, data, labels, maxVal) {
+  const el = document.getElementById(elId);
+  if (!el) return;
+  const max = maxVal || Math.max(1, ...data);
+  let h = '';
+  data.forEach((v, i) => {
+    const pct = (v / max) * 100;
+    h += '<div class="chart-bar"><div class="chart-bar-fill" style="height:' + pct + '%;"><span class="val">' + v + '</span></div><div class="chart-bar-label">' + labels[i] + '</div></div>';
+  });
+  el.innerHTML = h;
+}
+function chartsRender() {
+  try {
+    const st = JSON.parse(localStorage.getItem('bac_pomo_stats') || '{"daily":{}}');
+    const labels = [];
+    const data = [];
+    for (let i = 6; i >= 0; i--) {
+      const d = new Date(Date.now() - i * 86400000);
+      const key = d.toDateString();
+      labels.push(d.toLocaleDateString('ar-DZ', { weekday: 'short' }));
+      data.push(num(st.daily && st.daily[key]));
+    }
+    chartRenderBars('chart-pomo', data, labels);
+  } catch(e) {}
+  let pointsHistory;
+  try { pointsHistory = JSON.parse(localStorage.getItem('bac_points_history') || '{}'); } catch(e) { pointsHistory = {}; }
+  const labels2 = [], data2 = [];
+  for (let i = 6; i >= 0; i--) {
+    const d = new Date(Date.now() - i * 86400000);
+    const key = d.toDateString();
+    labels2.push(d.toLocaleDateString('ar-DZ', { weekday: 'short' }));
+    data2.push(i === 0 ? (pointsGet().points || 0) : num(pointsHistory && pointsHistory[key]));
+  }
+  chartRenderBars('chart-points', data2, labels2);
+}
+onPageShow('profile', profRender);
+// click on stream to edit
+document.addEventListener('DOMContentLoaded', function() {
+  const streamEl = document.getElementById('prof-stream');
+  if (streamEl) streamEl.addEventListener('click', profEditStream);
+});
+</script>
+
+<!-- الثيمات -->
+<script>
+const THEMES = {
+  blue: { primary: '#1a5f7a', secondary: '#2c7a9e', accent: '#4facfe' },
+  purple: { primary: '#6d28d9', secondary: '#7c3aed', accent: '#a855f7' },
+  green: { primary: '#047857', secondary: '#059669', accent: '#10b981' },
+  pink: { primary: '#be185d', secondary: '#db2777', accent: '#ec4899' },
+  orange: { primary: '#c2410c', secondary: '#ea580c', accent: '#f97316' }
+};
+function setColorTheme(name) {
+  const t = THEMES[name];
+  if (!t) return;
+  const style = document.getElementById('theme-override') || document.createElement('style');
+  style.id = 'theme-override';
+  style.textContent = `
+    header { background: linear-gradient(135deg, ${t.primary} 0%, ${t.secondary} 50%, ${t.primary} 100%) !important; }
+    nav ul li a { color: ${t.primary} !important; }
+    nav ul li a:hover, nav ul li a.active { background: #f0f4f8 !important; border-bottom-color: ${t.secondary} !important; color: ${t.secondary} !important; }
+    .btn-primary { background: linear-gradient(135deg, ${t.primary}, ${t.secondary}) !important; }
+    .content-section h2 { color: ${t.primary} !important; }
+    .progress-fill { background: linear-gradient(90deg, ${t.secondary}, ${t.accent}) !important; }
+    .countdown-circle.days { background: linear-gradient(135deg, ${t.primary}, ${t.secondary}) !important; }
+    .countdown-circle.hours { background: linear-gradient(135deg, ${t.secondary}, ${t.accent}) !important; }
+    .countdown-section::before { background: linear-gradient(90deg, ${t.primary}, ${t.secondary}, ${t.accent}, ${t.secondary}, ${t.primary}) !important; }
+    .theme-toggle { border-color: ${t.secondary} !important; color: ${t.secondary} !important; }
+    .theme-picker-btn { border-color: ${t.secondary} !important; color: ${t.secondary} !important; }
+    .ai-fab { background: linear-gradient(135deg, ${t.accent}, ${t.secondary}) !important; }
+    .search-fab { border-color: ${t.secondary} !important; color: ${t.secondary} !important; }
+  `;
+  if (!style.parentNode) document.head.appendChild(style);
+  document.querySelectorAll('.theme-dot').forEach(d => d.classList.remove('active'));
+  document.querySelectorAll('.theme-dot').forEach(d => {
+    const m = d.getAttribute('onclick').match(/'(\w+)'/);
+    if (m && m[1] === name) d.classList.add('active');
+  });
+  try { localStorage.setItem('bac_color_theme', name); } catch(e) {}
+  const opts = document.getElementById('theme-options');
+  if (opts) opts.classList.remove('open');
+}
+function toggleThemePicker() {
+  const opts = document.getElementById('theme-options');
+  if (opts) opts.classList.toggle('open');
+}
+(function() {
+  try {
+    const saved = localStorage.getItem('bac_color_theme');
+    if (saved && THEMES[saved]) setTimeout(() => setColorTheme(saved), 100);
+  } catch(e) {}
+})();
+</script>
+
+<!-- البحث -->
+<script>
+function openSearch() {
+  const modal = document.getElementById('search-modal');
+  if (!modal) return;
+  modal.classList.add('open');
+  setTimeout(() => { const i = document.getElementById('search-input'); if (i) i.focus(); }, 100);
+}
+function closeSearch() {
+  const modal = document.getElementById('search-modal');
+  if (modal) modal.classList.remove('open');
+}
+function doSearch() {
+  const q = (document.getElementById('search-input').value || '').trim().toLowerCase();
+  const box = document.getElementById('search-results');
+  if (!box) return;
+  if (!q) { box.innerHTML = '<div class="search-empty">اكتب للبحث...</div>'; return; }
+  const results = [];
+  const notes = localStorage.getItem('bac_notes') || '';
+  if (notes.toLowerCase().includes(q)) {
+    const idx = notes.toLowerCase().indexOf(q);
+    results.push({ title: '📝 ملاحظة', snippet: notes.substring(Math.max(0, idx - 30), idx + 60).replace(/\n/g, ' '), action: () => { closeSearch(); showPage('notes', document.querySelector('nav a[onclick*="notes"]')); } });
+  }
+  try {
+    const todos = todoGet();
+    todos.forEach(t => {
+      if (String(t.text).toLowerCase().includes(q)) {
+        results.push({ title: '✅ مهمة', snippet: t.text, action: () => { closeSearch(); showPage('todos', document.querySelector('nav a[onclick*="todos"]')); } });
+      }
+    });
+  } catch(e) {}
+  try {
+    const goals = goalGet();
+    Object.entries(goals).forEach(([k, g]) => {
+      if (g.text && g.text.toLowerCase().includes(q)) {
+        results.push({ title: '🎯 هدف', snippet: g.text, action: () => { closeSearch(); showPage('goals', document.querySelector('nav a[onclick*="goals"]')); } });
+      }
+    });
+  } catch(e) {}
+  try {
+    const fc = fcGet();
+    fc.forEach(c => {
+      if (c.q.toLowerCase().includes(q) || c.a.toLowerCase().includes(q)) {
+        results.push({ title: '🃏 بطاقة', snippet: c.q + ' → ' + c.a, action: () => { closeSearch(); showPage('lab', document.querySelector('nav a[onclick*="lab"]')); labSwitchTab('flashcards', document.querySelector('.lab-tab')); } });
+      }
+    });
+  } catch(e) {}
+  GLOSSARY.forEach(g => {
+    if (g.term.toLowerCase().includes(q) || g.def.toLowerCase().includes(q)) {
+      results.push({ title: '📖 ' + g.term, snippet: g.def.substring(0, 80), action: () => { closeSearch(); showPage('lab', document.querySelector('nav a[onclick*="lab"]')); setTimeout(() => labSwitchTab('glossary', document.querySelectorAll('.lab-tab')[4]), 100); } });
+    }
+  });
+  const pages = [
+    { name: 'الرئيسية', id: 'home', icon: '🏠' }, { name: 'جدول المراجعة', id: 'planner', icon: '🗓️' },
+    { name: 'حاسبة المعدل', id: 'calculator', icon: '🧮' }, { name: 'مهامي', id: 'todos', icon: '✅' },
+    { name: 'أهدافي', id: 'goals', icon: '🎯' }, { name: 'بومودورو', id: 'pomodoro', icon: '🍅' },
+    { name: 'محاكاة', id: 'sim', icon: '⏱️' }, { name: 'التتبع', id: 'track', icon: '📊' },
+    { name: 'نقاطي', id: 'points', icon: '🏆' }, { name: 'التقويم', id: 'calendar', icon: '📅' },
+    { name: 'المواعيد', id: 'exams', icon: '📆' }, { name: 'ملفات PDF', id: 'pdfs', icon: '📁' },
+    { name: 'نصائح', id: 'tips', icon: '💡' }, { name: 'ملاحظاتي', id: 'notes', icon: '📝' },
+    { name: 'حاسبة علمية', id: 'scicalc', icon: '🔬' }, { name: 'البيانات', id: 'data', icon: '💾' },
+    { name: 'اختبار', id: 'quiz', icon: '❓' }, { name: 'دليل الشعب', id: 'guide', icon: '📖' },
+    { name: 'المختبر', id: 'lab', icon: '🛠️' }, { name: 'ملفي الشخصي', id: 'profile', icon: '👤' }
+  ];
+  pages.forEach(p => {
+    if (p.name.includes(q)) {
+      results.push({ title: p.icon + ' صفحة: ' + p.name, snippet: 'انتقل إلى صفحة ' + p.name, action: () => { closeSearch(); showPage(p.id, document.querySelector('nav a[onclick*="' + p.id + '"]')); } });
+    }
+  });
+  if (!results.length) { box.innerHTML = '<div class="search-empty">لا نتائج لـ "' + esc(q) + '"</div>'; return; }
+  let h = '';
+  results.slice(0, 20).forEach((r, i) => {
+    h += '<div class="search-result" data-i="' + i + '"><strong>' + r.title + '</strong><small>' + esc(r.snippet) + '</small></div>';
+  });
+  box.innerHTML = h;
+  box.querySelectorAll('.search-result').forEach((el, i) => {
+    el.onclick = results[i].action;
+  });
+}
+document.addEventListener('keydown', e => {
+  if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); openSearch(); }
+  if (e.key === 'Escape') closeSearch();
+});
+</script>
+
+<!-- المساعد الذكي -->
+<script>
+var ai_history = [];
+var ai_isOpen = false;
+var ai_isTyping = false;
+try { ai_history = readList('bac_ai_history').map(m => ({ role: m.role === 'user' ? 'user' : 'bot', text: String(m.text ?? ''), ts: num(m.ts) })); } catch(e) { ai_history = []; }
+function aiSaveHistory() { try { localStorage.setItem('bac_ai_history', JSON.stringify(ai_history.slice(-50))); } catch(e) {} }
+function aiFormatBot(text) { const esc = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); return esc.replace(/\*([^*]+)\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>'); }
+function aiRenderMessages() {
+  const box = document.getElementById('ai-messages'); if (!box) return;
+  box.innerHTML = '';
+  ai_history.forEach(m => {
+    const div = document.createElement('div');
+    div.className = 'ai-msg ' + m.role;
+    if (m.role === 'bot') div.innerHTML = aiFormatBot(m.text);
+    else div.textContent = m.text;
+    box.appendChild(div);
+  });
+  box.scrollTop = box.scrollHeight;
+}
+function aiAddMessage(role, text) {
+  ai_history.push({ role: role, text: text, ts: Date.now() });
+  aiSaveHistory();
+  const box = document.getElementById('ai-messages'); if (!box) return;
+  const div = document.createElement('div');
+  div.className = 'ai-msg ' + role;
+  if (role === 'bot') div.innerHTML = aiFormatBot(text);
+  else div.textContent = text;
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+}
+function aiShowTyping() {
+  const box = document.getElementById('ai-messages'); if (!box) return;
+  const div = document.createElement('div');
+  div.className = 'ai-msg typing';
+  div.id = 'ai-typing';
+  div.innerHTML = '<span></span><span></span><span></span>';
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+}
+function aiHideTyping() { const el = document.getElementById('ai-typing'); if (el) el.remove(); }
+function aiQuickReplies(list) {
+  const box = document.getElementById('ai-quick'); if (!box) return;
+  box.innerHTML = '';
+  list.forEach(q => {
+    const btn = document.createElement('button');
+    btn.textContent = q;
+    btn.onclick = () => { box.innerHTML = ''; aiSend(q); };
+    box.appendChild(btn);
+  });
+}
+function aiToggle() {
+  const chat = document.getElementById('ai-chat'), fab = document.getElementById('ai-fab');
+  if (!chat) return;
+  ai_isOpen = !ai_isOpen;
+  chat.classList.toggle('open', ai_isOpen);
+  if (ai_isOpen) {
+    if (fab) fab.classList.remove('has-notif');
+    if (ai_history.length === 0) {
+      setTimeout(() => {
+        aiAddMessage('bot', '👋 أهلاً! أنا المساعد الذكي لموقع بكالوريا الجزائر.\n\nيمكنني مساعدتك في:\n• معرفة الأيام المتبقية\n• فتح أي صفحة\n• إخبارك بالمعاملات\n• نصائح وتشجيع\n\nاكتب *مساعدة* لرؤية كل شيء.');
+        aiQuickReplies(['كم باقي؟', 'نصائح', 'مساعدة', 'افتح الجدول']);
+      }, 200);
+    } else {
+      setTimeout(() => { const box = document.getElementById('ai-messages'); if (box) box.scrollTop = box.scrollHeight; }, 250);
+    }
+    setTimeout(() => { const input = document.getElementById('ai-input'); if (input) input.focus(); }, 350);
+  }
+}
+function aiFindSubject(text) {
+  for (const s in SPECIAL_SUBJECTS) { if (text.indexOf(s) !== -1) return { subject: s, coef: SPECIAL_SUBJECTS[s], special: true }; }
+  for (const stream in PL_COEFS) { for (const subj in PL_COEFS[stream]) { if (text.indexOf(subj) !== -1 && subj.length >= 3) return { subject: subj, coef: PL_COEFS[stream][subj], stream: stream }; } }
+  return null;
+}
+function aiFindPage(text) {
+  const pages = {
+    'الرئيسيه': 'home', 'الرئيسية': 'home', 'الرئيسة': 'home', 'رئيسية': 'home', 'home': 'home',
+    'جدول': 'planner', 'الجدول': 'planner', 'planner': 'planner',
+    'معدل': 'calculator', 'المعدل': 'calculator', 'calculator': 'calculator',
+    'مهام': 'todos', 'مهامي': 'todos', 'todos': 'todos',
+    'أهدافي': 'goals', 'اهدافي': 'goals', 'goals': 'goals',
+    'بومودورو': 'pomodoro', 'مؤقت': 'pomodoro', 'pomodoro': 'pomodoro',
+    'محاكاة': 'sim', 'sim': 'sim',
+    'تتبع': 'track', 'track': 'track',
+    'نقاطي': 'points', 'نقاط': 'points', 'points': 'points',
+    'تقويم': 'calendar', 'calendar': 'calendar',
+    'مواعيد': 'exams', 'exams': 'exams',
+    'ملفات': 'pdfs', 'pdf': 'pdfs', 'pdfs': 'pdfs',
+    'نصائح': 'tips', 'tips': 'tips',
+    'ملاحظات': 'notes', 'ملاحظاتي': 'notes', 'notes': 'notes',
+    'علمية': 'scicalc', 'scicalc': 'scicalc',
+    'بيانات': 'data', 'data': 'data',
+    'اختبار': 'quiz', 'quiz': 'quiz',
+    'دليل': 'guide', 'guide': 'guide',
+    'مختبر': 'lab', 'المختبر': 'lab', 'lab': 'lab',
+    'ملفي': 'profile', 'الملف': 'profile', 'بروفايل': 'profile', 'profile': 'profile'
+  };
+  const names = {
+    home: 'الرئيسية', planner: 'جدول المراجعة', calculator: 'حاسبة المعدل',
+    todos: 'قائمة المهام', goals: 'أهدافي', pomodoro: 'بومودورو',
+    sim: 'محاكاة الامتحان', track: 'تتبع المراجعة', points: 'نقاطي',
+    calendar: 'التقويم', exams: 'مواعيد الامتحانات', pdfs: 'ملفات PDF',
+    tips: 'نصائح المراجعة', notes: 'ملاحظاتي', scicalc: 'الحاسبة العلمية',
+    data: 'البيانات', quiz: 'اختبر نفسك', guide: 'دليل الشعب',
+    lab: 'المختبر', profile: 'ملفي الشخصي'
+  };
+  const keys = Object.keys(pages).sort((a, b) => b.length - a.length);
+  for (let i = 0; i < keys.length; i++) {
+    if (text.indexOf(keys[i]) !== -1) {
+      const id = pages[keys[i]];
+      return { id: id, name: names[id] };
+    }
+  }
+  return null;
+}
+function aiFindStream(text) {
+  const map = { 'علوم تجريبية': 'sciences', 'علوم': 'sciences', 'تجريبية': 'sciences', 'رياضيات': 'math', 'الرياضيات': 'math', 'تقني': 'tech', 'تكنولوجيا': 'tech', 'تسيير': 'gestion', 'اقتصاد': 'gestion', 'محاسبة': 'gestion', 'آداب': 'lettres', 'فلسفة': 'lettres', 'لغات': 'langues', 'أجنبية': 'langues' };
+  for (const k in map) { if (text.indexOf(k) !== -1) return map[k]; }
+  return null;
+}
+function aiGenerateResponse(userText) {
+  const t = userText.toLowerCase().trim();
+  if (/امسح|مسح|احذف|clear/i.test(t) && /محادثة|محادثه|دردشة|chat/i.test(t)) {
+    ai_history = []; aiSaveHistory(); aiRenderMessages();
+    return '✅ تم مسح المحادثة.';
+  }
+  if (/^(السلام|سلام|مرحبا|مرحبًا|أهلا|أهلاً|هاي|هلا|صباح|مساء|bonjour|hello|hi|salut)/i.test(t)) {
+    return 'وعليكم السلام! 👋\nأنا هنا لمساعدتك.\n\nاكتب "مساعدة" لرؤية كل ما يمكنني فعله.';
+  }
+  if (/(شكرا|شكراً|merci|thanks|thx|بارك الله)/i.test(t)) {
+    return 'العفو! 🌟 بالتوفيق في مراجعتك.';
+  }
+  if (/من انت|من أنت|شكون انت|شكون أنت|who are you|qui es-tu/i.test(t)) {
+    return '🤖 أنا المساعد الذكي لموقع "بكالوريا الجزائر".\nأعمل محليًا في متصفحك، بدون إنترنت.\n\nأستطيع:\n• التنقل بين الصفحات\n• إخبارك بالمعاملات\n• حساب الأيام المتبقية\n• نصائح وتشجيع';
+  }
+  if (/^(مساعدة|مساعد|ساعد|help|aide|مساعده)/i.test(t) || /وش تقدر|ماذا تستطيع|كيفاش نستعملك|واش دير|أحتاج مساعدة/i.test(t)) {
+    return '📋 *ما يمكنني فعله:*\n\n🧭 *التنقل:*\n• "افتح جدول المراجعة"\n• "افتح المعدل"\n• "افتح بومودورو"\n• "افتح المختبر"\n• "افتح ملفي"\n\n📊 *البيانات:*\n• "كم باقي؟"\n• "كم نقطة؟"\n• "كم يوم streak؟"\n\n📚 *المواد:*\n• "معامل الرياضيات؟"\n\n💡 *النصائح:*\n• "نصائح"\n• "اقتباس"';
+  }
+  const navMatch = t.match(/(?:افتح|اذهب|روح|انتقل|نقل|open|go)\s+(.+)/i);
+  if (navMatch) {
+    const target = aiFindPage(navMatch[1]);
+    if (target) {
+      showPage(target.id, document.querySelector('nav a[onclick*="' + target.id + '"]'));
+      return '✅ فتحت صفحة *' + target.name + '*';
+    }
+    return '🤔 ما لقيتش هذه الصفحة.';
+  }
+  if (!/streak|strek|سلسلة|متتالي/i.test(t) && /كم (باقي|تبقى|بقي|يوم)|العداد|countdown|شحال/i.test(t)) {
+    const diff = EXAM_DATE - Date.now();
+    if (diff <= 0) return '🎉 البكالوريا بدأت!';
+    const d = Math.floor(diff / 86400000), w = Math.floor(d / 7), r = d % 7;
+    return '⏳ باقي *' + d + ' يوم* (حوالي ' + w + ' أسبوع و ' + r + ' يوم).\n\n' + (d < 30 ? '🔥 الأيام الأخيرة!' : d < 90 ? '💪 الوقت كافي.' : '📚 نظّم وقتك.');
+  }
+  if (/streak|strek|سلسلة|أيام متتالية/i.test(t)) {
+    const s = parseInt(localStorage.getItem('bac_streak') || '0');
+    return '🔥 لديك *' + s + ' يوم متتالي* من المراجعة.';
+  }
+  if (/نقاط|نقطة|نقطه|points|رصيد/i.test(t)) {
+    const p = pointsGet();
+    return '🏆 لديك *' + (p.points || 0) + ' نقطة*.\n\n• بومودورو: ' + (p.sessions || 0) + '\n• مهام: ' + (p.todos || 0) + '\n• أهداف: ' + (p.goals || 0) + '\n• فصول: ' + (p.chapters || 0);
+  }
+  if (/معامل|coef/i.test(t)) {
+    const names = { sciences: 'علوم تجريبية', math: 'رياضيات', tech: 'تقني رياضي', gestion: 'تسيير واقتصاد', lettres: 'آداب وفلسفة', langues: 'لغات أجنبية' };
+    const keys = [[/تقني( رياضي)?/, 'tech'], [/تسيير( و ?اقتصاد)?/, 'gestion'], [/[آا]داب( و ?فلسفة)?/, 'lettres'], [/لغات( [أا]جنبية)?/, 'langues'], [/(علوم )?تجريبي(ة|ه)?/, 'sciences'], [/شعب(ة|ه) (ال)?رياضيات/, 'math']];
+    let rest = t, stream = null;
+    for (const k of keys) if (k[0].test(rest)) { stream = k[1]; rest = rest.replace(k[0], ''); break; }
+    const subs = [...new Set(Object.values(PL_COEFS).flatMap(Object.keys))].sort((a, b) => b.length - a.length);
+    const name = subs.find(n => rest.indexOf(n.replace(/^ال/, '')) !== -1);
+    if (name) {
+      const list = Object.keys(PL_COEFS).filter(k => PL_COEFS[k][name] && (!stream || k === stream));
+      if (list.length) return '📚 *معامل ' + name + ':*\n\n' + list.map(k => '• ' + names[k] + ': ' + PL_COEFS[k][name]).join('\n');
+      return '🤔 مادة ' + name + ' غير موجودة في شعبة ' + names[stream] + '.';
+    }
+  }
+  const subj = aiFindSubject(t);
+  if (subj && /(معامل|coefficient|coef|شحال|كم)/i.test(t)) {
+    return '📚 *' + subj.subject + '* — معامل *' + subj.coef + '*' + (subj.special ? '\n\nℹ️ مادة خاصة.' : '');
+  }
+  if (aiFindStream(t) && /(مواد|شعبة|شعبتي|موادها|subjects)/i.test(t)) {
+    const stream = aiFindStream(t);
+    const names = { sciences: 'العلوم التجريبية', math: 'الرياضيات', tech: 'تقني رياضي', gestion: 'تسيير واقتصاد', lettres: 'آداب وفلسفة', langues: 'لغات أجنبية' };
+    const subs = Object.entries(PL_COEFS[stream]).map(e => '• ' + e[0] + ' (معامل ' + e[1] + ')').join('\n');
+    return '📚 *مواد ' + names[stream] + ':*\n\n' + subs;
+  }
+  if (/نصائح|نصيحة|كيف نراجع|study tips/i.test(t)) {
+    return '💡 *نصائح:*\n\n📅 جدول يومي ثابت\n🎯 ابدأ بالمواد العالية المعامل\n📝 حل مواضيع سابقة\n🧠 راجع بانتظام\n☕ راحة كل 50 دقيقة\n😴 نم 7-8 ساعات\n🚫 أغلق الهاتف';
+  }
+  if (/تحفيز|حماس|اقتباس|motivation|حفزني|محبط|تعبان/i.test(t)) {
+    return '💪 ' + QUOTES[Math.floor(Math.random() * QUOTES.length)] + '\n\n🌟 أنت أقوى مما تظن.';
+  }
+  if (/كيف نحسب|معدل|calcul/i.test(t)) {
+    return '🧮 *حاسبة المعدل:*\n\n1. افتح "المعدل"\n2. اختر شعبتك\n3. أدخل نقاطك\n4. النتيجة تلقائية\n\n✅ المواد الخاصة (تربية بدنية + اللغة الأمازيغية) مع خيار "معفى".';
+  }
+  if (/مواعيد|امتحان|جدول الامتحان|exams/i.test(t)) {
+    return '📅 افتح صفحة "المواعيد" واختر شعبتك.\n\n⚠️ الجدول استرشادي.';
+  }
+  if (/بومودورو|pomodoro|مؤقت|تركيز/i.test(t)) {
+    return '🍅 *بومودورو:*\n\n⏱️ 25 د عمل → 5 د راحة\n🔄 كرر 4 مرات → راحة 15 د\n\n✅ كل جلسة = +10 نقاط';
+  }
+  if (/جدول|تخطيط|planner/i.test(t)) {
+    return '🗓️ افتح "الجدول"، اختر شعبتك، حدد المواد الضعيفة، واضغط "اصنع جدولي".';
+  }
+  return '🤔 لم أفهم.\n\n💡 جرّب:\n• "كم باقي؟"\n• "افتح الجدول"\n• "معامل الرياضيات؟"\n• "نصائح"\n• "مساعدة"';
+}
+function aiSend(text) {
+  if (ai_isTyping) return;
+  const input = document.getElementById('ai-input');
+  const userText = (text !== undefined ? text : (input ? input.value : '')).trim();
+  if (!userText) return;
+  if (input && text === undefined) input.value = '';
+  aiAddMessage('user', userText);
+  const qbox = document.getElementById('ai-quick'); if (qbox) qbox.innerHTML = '';
+  ai_isTyping = true;
+  aiShowTyping();
+  const sendBtn = document.getElementById('ai-send'); if (sendBtn) sendBtn.disabled = true;
+  const response = aiGenerateResponse(userText);
+  const delay = Math.min(1500, 400 + response.length * 3);
+  setTimeout(() => {
+    aiHideTyping();
+    aiAddMessage('bot', response);
+    ai_isTyping = false;
+    if (sendBtn) sendBtn.disabled = false;
+    if (/ما يمكنني/.test(response)) aiQuickReplies(['كم باقي؟', 'نصائح', 'افتح الجدول', 'معامل الرياضيات']);
+  }, delay);
+}
+if (ai_history.length > 0) aiRenderMessages();
+else { const fab = document.getElementById('ai-fab'); if (fab) fab.classList.add('has-notif'); }
+pointsRender();
+</script>
+
+<script>
+  (function () {
+    'use strict';
+
+    var B = 'https://eddirasa.com/ens-sec/3as/bac-solutions/';
+    var S = B + 'subject/';
+
+    var links = {
+      'اللغة العربية':         S + 'arabic/',
+      'التاريخ والجغرافيا':     S + 'history-geography/',
+      'اللغة الفرنسية':         S + 'french/',
+      'علوم الطبيعة والحياة':   S + 'sciences/',
+      'الرياضيات':             S + 'mathematics/',
+      'الفيزياء':              S + 'physics/',
+      'الفلسفة':               S + 'philosophy/',
+      'اللغة الإنجليزية':      S + 'english/',
+      'التربية الإسلامية':      S + 'islamic/',
+      'القانون':               S + 'law/',
+      'المحاسبة والاقتصاد':     S + 'accounting-management/',
+      'التكنولوجيا':           B
+    };
+
+    function set(a, url, text) {
+      a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.textContent = text;
+    }
+
+    function init() {
+      var root = document.querySelector('#page-pdfs');
+      if (!root) return;
+
+      root.querySelectorAll('.resource-card').forEach(function (card) {
+        if (card.dataset.fixed === '1') return;
+        card.dataset.fixed = '1';
+
+        var h = card.querySelector('h3');
+        var a = card.querySelector('a.btn');
+        if (!h || !a) return;
+
+        var name = h.textContent.trim();
+        if (!links[name]) return;
+
+        set(a, links[name], '📥 فتح القسم');
+
+        if (name === 'المحاسبة والاقتصاد') {
+          var eco = card.cloneNode(true);
+          eco.dataset.fixed = '1';
+          eco.querySelector('h3').textContent = 'الاقتصاد والمناجمنت';
+          set(eco.querySelector('a.btn'), S + 'economics-management/', '📥 فتح القسم');
+          h.textContent = 'التسيير المحاسبي والمالي';
+          card.after(eco);
+        }
+
+        if (name === 'التكنولوجيا') {
+          [
+            ['electrical-engineering', '📥 الهندسة الكهربائية'],
+            ['mechanical-engineering', '📥 الهندسة الميكانيكية']
+          ].forEach(function (x) {
+            var b = a.cloneNode();
+            set(b, S + x[0] + '/', x[1]);
+            b.style.marginBottom = '8px';
+            a.insertAdjacentElement('beforebegin', b);
+          });
+          set(a, B, '📥 المدنية والطرائق (الأرشيف)');
+        }
+      });
+
+      var note = root.querySelector('.info-box p');
+      if (note) {
+        note.textContent = 'روابط المواد تؤدي إلى موقع الدراسة الجزائري (eddirasa.com).';
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  })();
+  </script>
+
+<script>
+// منع النسخ والنقر الأيمن خارج خانات الكتابة
+['contextmenu', 'copy', 'cut', 'selectstart', 'dragstart'].forEach(function (type) {
+  document.addEventListener(type, function (e) {
+    const el = e.target.nodeType === 1 ? e.target : e.target.parentElement;
+    if (el && el.closest('input, textarea')) return;
+    e.preventDefault();
+  });
+});
+</script>
+
+</body>
+</html>
